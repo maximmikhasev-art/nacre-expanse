@@ -1,0 +1,273 @@
+/* Navigation, selected system and turn decisions share one control surface. */
+:root{
+ --charcoal:#0a1017;
+ --cockpit:#101c27;
+ --surface21:#142631;
+ --divider21:#294654;
+ --accent21:#74e5dc;
+ --amber21:#f4cb7d;
+ --danger21:#ff9fb7;
+ --rw:clamp(290px,24vw,365px);
+ --gold:var(--amber21);
+ --cyan:var(--accent21);
+ --ink:#ecf6f5;
+ --muted:#acc2c9;
+ --line:var(--divider21);
+ --font:"Aptos","Segoe UI",system-ui,sans-serif;
+ --head:"Aptos Display","Segoe UI",system-ui,sans-serif;
+}
+#game10{
+ height:100dvh;
+ display:grid;
+ grid-template-columns:minmax(0,1fr) var(--rw);
+ grid-template-rows:58px minmax(0,1fr);
+ background:var(--charcoal);
+}
+#dock,#clock,#rail,#viewport{border:0;border-radius:0;min-width:0}
+#dock,#clock{background:#121d27;border-bottom:1px solid #2b4656}
+#dock{
+ grid-area:1/1/2/2;
+ display:flex;
+ align-items:stretch;
+ gap:4px;
+ padding:7px 16px;
+ overflow:visible;
+}
+#dock button{
+ min-width:0;
+ flex-direction:row;
+ gap:7px;
+ padding:0 13px;
+ background:transparent;
+ color:#cce0e4;
+ border-color:transparent;
+ font-size:14px;
+ font-weight:640;
+ border-radius:5px;
+}
+#dock button:hover:not(:disabled){background:#1e3541;color:#fff}
+#dock .brand21{padding-left:0;margin-right:10px;color:#b3fff0;font:800 15px/1 var(--head);letter-spacing:.16em}
+.brandMark21{
+ display:inline-block;flex:none;width:22px;height:22px;
+ border:2px solid #7fe4e0;
+ background:linear-gradient(135deg,transparent 42%,#7fe4e0 43% 55%,transparent 56%);
+ transform:rotate(-12deg);
+ clip-path:polygon(0 0,73% 0,100% 26%,100% 100%,27% 100%,0 73%);
+}
+#dock .commandMenu21{margin-left:auto;background:#1a2d3a;border-color:#375361;padding:0 17px}
+#dock svg{max-height:22px;max-width:23px;opacity:.9}
+#clock{grid-area:1/2/2/3;padding:7px 13px 7px 10px;gap:6px}
+#clock button.advance10{color:#101b1b;background:var(--amber21);border-color:var(--amber21);border-radius:4px;max-width:none}
+#clock button.advance10 span{display:inline;color:#3e3928;border-color:#8a7757}
+#clock button.advance10:hover:not(:disabled){background:#ffdda2}
+#clock button.advance10 b{font:750 16px/1 var(--font)}
+#clock button.wait10{width:42px;flex:none;border-radius:4px;background:#1a2e3b;border-color:#375361}
+#clock button.wait10 span{border:0;padding:0;color:#dcecf0;font:700 24px/1 var(--font);display:inline}
+#viewport{grid-area:2/1/3/2;background:#050d17}
+#sky{
+ background:
+  linear-gradient(90deg,#69d7e114 1px,transparent 1px) 0 0/12.5% 100%,
+  linear-gradient(0deg,#69d7e114 1px,transparent 1px) 0 0/100% 16.6667%,
+  linear-gradient(120deg,#07101a70,#070d18b0),
+  var(--nebula) center/cover;
+}
+#sky .sun10:focus-visible{outline:2px solid #a4fff4;outline-offset:1px}
+#sky .name10{border-radius:2px;background:#08141cde;color:var(--claim);font-size:clamp(11px,1vw,14px)}
+#sky .home .name10{color:#bffaf2;font-weight:750}
+#mapTools{left:18px;top:14px;pointer-events:none}
+.chartLabel21{display:flex;gap:10px;align-items:flex-start;color:#e8faf6;line-height:1.28;background:#08121cd9;border:1px solid #2c4656;padding:9px 12px;border-radius:4px}
+.chartLabel21 b{font:700 15px/1.22 var(--head)}
+.chartLabel21 small{display:block;color:#a9c4ca;font-size:12px;margin-top:3px}
+.signalDot21{background:#7ae4da;border-radius:50%;width:7px;height:7px;margin-top:6px;box-shadow:0 0 14px #7ae4da90}
+#mapDate{right:16px;top:14px}
+.mapZoom21{gap:4px;background:#08121cd9;border-radius:4px;padding:3px}
+.mapZoom21 button{border-radius:3px;border-color:#35515d;background:#182a37;min-height:36px;padding:4px 9px}
+.mapZoom21 button.active{border-color:#54857f;color:#a3fff3}
+#orderBar{left:18px;bottom:14px;right:18px;pointer-events:none}
+#orderBar .target10{width:max-content;max-width:100%;border-color:#72a8a8;background:#142a36;pointer-events:auto}
+.chartLegend21{display:flex;gap:5px 15px;flex-wrap:wrap;width:max-content;max-width:100%;padding:7px 11px;color:#bdd3d7;background:#091520e8;border:1px solid #2d4959;border-radius:3px;font-size:12px}
+.chartLegend21 span{display:flex;gap:6px;align-items:center}
+.chartLegend21 i{display:inline-block;width:7px;height:7px;background:#92fff0;border-radius:2px}
+.chartLegend21 span:nth-child(2) i{background:#e69ab9}
+.chartLegend21 span:nth-child(3) i{background:#9cabb7;border-radius:100%}
+#rail{
+ grid-area:2/2/3/3;
+ padding:14px 13px 13px;gap:12px;
+ background:#101c26;border-left:1px solid #304957;overflow:auto;
+ display:flex;flex-direction:column;align-items:stretch;
+}
+#rail section{flex:0 0 auto;background:var(--surface21);border:1px solid #304b59;border-radius:5px;min-width:0}
+.overview21{padding:11px 12px}
+.empireName21{display:flex;align-items:center;gap:10px}
+.empireName21 b{font-size:16px;display:block;color:#f6fcfc}
+.empireName21 small{font-size:12px;color:#b4cdd2}
+.meterRow21{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:9px}
+#rail .meter21{border-radius:3px;border:1px solid #395765;background:#101e2a;padding:6px;color:#e4f5f6;min-height:33px;font-size:13px;font-weight:650}
+#rail .meter21 .alarm10{font-style:normal;color:#ffb1c6}
+.systemCard21{padding:12px;box-shadow:inset 3px 0 #64c9c5}
+.systemTitle21,.planetLead21{display:flex;align-items:center;gap:12px;min-width:0}
+.systemTitle21 .lit10{flex:none}
+.systemTitle21 h2{margin:2px 0;font:750 23px/1.06 var(--head);color:#e9f7f6}
+.systemTitle21 small,.planetLead21 small{color:#8bdad7;font-size:12px;font-weight:640}
+.systemTitle21 p,.planetLead21 p,.systemFlight21 p{margin:3px 0 0;font-size:13px;color:#c2d4d9}
+.systemPrimary21{display:flex;gap:6px;flex-wrap:wrap;margin-top:11px}
+.systemPrimary21 button{flex:1 1 auto;font-size:13px}
+.localColonies21{margin:9px 0 0;padding:0;list-style:none}
+.localColonies21 li+li{margin:4px 0 0}
+.localFleet21{margin-top:5px}
+.arrivalCard21{border-left:2px solid #8cf4e5;border-radius:2px;padding:8px 10px;background:#102f39;color:#cefcf3;font-size:13px;margin:8px 0}
+.brief21{padding:11px 12px}
+.brief21 h3{font:700 15px/1.1 var(--head);margin:0 0 8px;color:#e4f0f1;display:flex;justify-content:space-between}
+.brief21 h3 span{font-size:12px;color:#b4d7da}
+.muted21{color:var(--muted);font-size:14px}
+.actionRow21{
+ display:flex;align-items:center;justify-content:space-between;gap:10px;
+ text-align:left;width:100%;min-width:0;border-radius:3px;background:#142631;border:1px solid #304b59;
+ padding:8px 9px;color:#e7f3f6;font-weight:550;margin:0;
+}
+.actionRow21+.actionRow21{margin-top:5px}
+.actionRow21 span{min-width:0}
+.actionRow21 strong,.actionRow21 small{display:block;line-height:1.3}
+.actionRow21 small{font-size:12px;font-weight:430;color:#adc6cd}
+.actionRow21 i{font-size:18px;color:#83c9c9;font-style:normal}
+.actionRow21.food,.actionRow21.budget,.actionRow21.raid{border-left:2px solid var(--danger21)}
+.actionRow21.food strong,.actionRow21.budget strong{color:#ffc0d1}
+.actionRow21.vote,.actionRow21.frontier{border-left:2px solid var(--amber21)}
+.actionRow21.refit27{flex-wrap:wrap;gap:6px 10px}
+.actionRow21.refit27 span{flex:1 1 110px;overflow-wrap:anywhere}
+.actionRow21.refit27 button{font-size:13px;padding:7px 10px}
+.researchBrief21{padding:8px 0;margin:4px 0;color:#edf6f5}
+.researchBrief21 small{display:block;color:#94c2c7;font-size:12px}
+.researchBrief21 b{display:block;font-size:13px;margin-top:3px}
+.researchBrief21 progress{width:100%;height:8px;accent-color:#88e9db}
+.compact21{border:1px solid #365664;border-radius:4px;background:#101f2c;margin:8px 0;padding:8px 10px;color:#c4d8df}
+.compact21 summary{font-weight:650;color:#dae9e9;cursor:pointer}
+.compact21[open]>summary{margin-bottom:9px}
+.compact21 summary::marker{color:#8ee5d9}
+.compact21>p{font-size:14px}
+.commandGrid21,.help21{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.commandGrid21 section,.help21 section{background:#122430;border:1px solid #315262;padding:11px;border-radius:5px}
+.commandGrid21 h3,.help21 h3{font:700 17px/1.2 var(--head);margin:0 0 9px;color:#a5efe7}
+.help21 p{margin:0;font-size:14px;color:#d3e2e8}
+.menu21,.setupPage21{max-width:780px;margin:auto}
+.menuIntro21,.setupHero21,.surveyCard21{display:flex;align-items:center;gap:15px;background:#142a36;border:1px solid #365866;padding:14px;border-radius:5px}
+.menuIntro21 h3,.setupHero21 h3,.surveyCard21 h3{margin:0 0 4px;color:#f4f9f9;font:750 22px/1.12 var(--head)}
+.menuIntro21 p,.setupHero21 p,.surveyCard21 p{margin:0;color:#b7d5df}
+.setupHero21 small,.surveyCard21 small{display:block;color:#a9c4cb;margin-top:4px}
+.setupForm21{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:11px 0}
+.setupForm21 label,.systemDispatch21 label{display:grid;gap:4px;font-size:14px;min-width:0}
+.setupForm21 select,.setupForm21 input,.systemDispatch21 select{width:100%;min-width:0;padding:8px;background:#0a1823;border:1px solid #446572;border-radius:4px;color:#e9f8f7}
+.setupRule21{margin:10px 0;border-top:1px solid #2d4855;padding-top:10px}
+.setupRule21 .barrow{margin:5px 0}
+.setupRule21 b,.setupForm21 label b{color:#d6eced}
+.systemWork21{display:grid;grid-template-columns:minmax(130px,.8fr) minmax(0,2fr);gap:12px}
+.planetTabs21{display:flex;flex-direction:column;gap:6px;min-width:0}
+.planetTab21{display:flex;align-items:center;gap:8px;text-align:left;background:#142732;border-color:#345362;min-width:0}
+.planetTab21 span{min-width:0;overflow-wrap:anywhere}
+.planetTab21 b,.planetTab21 small{display:block;line-height:1.2}
+.planetTab21 small{color:#aac5cb}
+.planetTab21.selected{border-color:#83d8d1;background:#1d3a46;color:#f0fcfc}
+.planetPanel21,.systemFlight21{min-width:0;background:#142631;border:1px solid #355561;border-radius:5px;padding:14px}
+.planetLead21 h3,.systemFlight21 h3{margin:0;color:#effaf9;font:750 22px/1.08 var(--head)}
+.planetLead21 p{max-width:58ch}
+.planetAction21{min-height:42px;margin-bottom:0}
+.planetFacts21{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.planetFacts21>div{border-top:1px solid #3a5965;padding:6px 0}
+.planetFacts21 dt{color:#9bc3c8;font-size:12px}
+.planetFacts21 dd{margin:3px 0 0;font-size:14px;font-weight:650}
+.systemFlight21{margin-top:12px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.systemFlight21 h3{font-size:17px}
+.systemFlight21 .barrow{margin:0}
+#window10 .windowHead{background:#172b38;border:0;border-bottom:1px solid #426473;padding:10px 17px}
+#window10 .windowHead h2{color:#e7f8f5;font-weight:740;text-shadow:none}
+#windowTitle:focus{outline:none}
+#inside{background:#0e1d29;padding:15px}
+#window10{background:#0e1d29;border-color:#5a7e88;border-radius:8px}
+button:focus-visible,summary:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #9bf5e8;outline-offset:2px}
+@media(max-width:1070px){
+ #dock{padding-inline:10px}
+ #dock button{padding-inline:9px}
+ #dock .brand21{margin-right:2px}
+}
+@media(max-width:760px){
+ #game10{grid-template-columns:minmax(0,1fr);grid-template-rows:54px minmax(180px,1fr) clamp(186px,34dvh,310px) 50px}
+ #dock{grid-area:1/1/2/2;padding:5px 8px;justify-content:space-between;gap:2px}
+ #dock .brand21{padding:0 6px;margin-right:0}
+ #dock .brand21 b{display:none}
+ #dock svg{display:none!important}
+ #dock button{font-size:13px;padding:0 8px}
+ #dock .commandMenu21{margin:0;padding:0 11px}
+ #viewport{grid-area:2/1/3/2}
+ #sky{min-width:0;min-height:0}
+ #sky .sun10{width:28px;height:30px}
+ #sky .name10{font-size:10px;padding:2px}
+ #sky .sun10:not(.home):not(.selected) .name10{display:none}
+ #rail{grid-area:3/1/4/2;display:flex;flex-direction:column;gap:7px;padding:7px 9px;border-top:1px solid #3b5b66;border-left:0}
+ #rail .overview21{order:0;display:flex;align-items:center;justify-content:space-between;gap:6px;padding:6px 9px}
+ .overview21 .meterRow21{margin:0}
+ .empireName21{gap:6px}
+ .empireName21 .race-portrait{width:26px!important;height:26px!important}
+ .empireName21 b{font-size:13px}
+ .empireName21 small{font-size:11px}
+ #rail .meter21{padding:4px 5px;min-height:29px;font-size:12px}
+ #rail .brief21{order:2}
+ #rail .brief21:has(.actionRow21.food,.actionRow21.raid,.actionRow21.vote){order:1}
+ #rail .systemCard21{order:1;padding:8px 10px}
+ #rail .brief21:has(.actionRow21.food,.actionRow21.raid,.actionRow21.vote)+.systemCard21{order:2}
+ .systemTitle21 img{width:41px!important;height:41px!important}
+ .systemTitle21 h2{font-size:20px}
+ #clock{grid-area:4/1/5/2;border-top:1px solid #365360;border-bottom:0;padding:5px 9px}
+ #clock button.advance10 span{display:inline}
+ #mapTools{top:6px;left:7px}
+ #mapDate{top:6px;right:7px}
+ .chartLabel21{padding:5px 7px;font-size:12px}
+ .chartLabel21 b{font-size:13px}
+ .chartLabel21 small{margin-top:1px;font-size:11px}
+ .mapZoom21 button{font-size:12px;min-height:29px}
+ #orderBar{left:7px;bottom:6px;right:7px}
+ .chartLegend21{padding:3px 6px;gap:5px 10px;font-size:10px}
+ .commandGrid21,.help21{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .planetFacts21{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:450px){
+ #dock button{font-size:12px;padding:0 4px}
+ #dock .commandMenu21{padding-inline:8px}
+ .brandMark21{width:17px;height:17px}
+ .commandGrid21,.help21{grid-template-columns:minmax(0,1fr)}
+ .systemWork21{grid-template-columns:minmax(0,1fr)}
+ .planetTabs21{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .planetTab21{padding:6px 7px;font-size:13px}
+ .planetTab21 img{width:25px!important;height:25px!important}
+ .planetLead21 img{width:58px!important;height:58px!important}
+ #inside{padding:10px}
+}
+.dockSetup21{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:9px}
+.dockField21{display:grid;gap:4px;min-width:0;color:#acd6db;font-size:13px;font-weight:650}
+.dockField21 select{min-width:0;width:100%;border:1px solid #446572;background:#0c1c27;color:#e5f5f4;border-radius:3px;padding:7px}
+.dockTabs21{display:flex;gap:6px;margin:12px 0 8px}
+.dockTabs21 button{flex:1 1 0}
+.dockContent21{min-width:0}
+.dockContent21 .dkPreview{max-width:600px;margin-inline:auto}
+.dockSystems21{display:grid;grid-template-columns:1fr 1.3fr;gap:9px}
+@media(max-width:640px){
+ .dockSetup21{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .dockSetup21 label:first-child{grid-column:1/-1}
+ .dockSystems21{grid-template-columns:minmax(0,1fr)}
+ .dockTabs21 button{font-size:13px;padding-inline:5px}
+}
+.briefShort21{display:none}
+@media(max-width:760px){
+ #dock canvas{display:none}
+ #dock button{justify-content:center;flex:1 1 auto}
+ #dock .brand21{flex:0 0 29px}
+ #rail .overview21{display:grid;grid-template-columns:minmax(0,1fr) max-content max-content;gap:6px}
+ .briefShort21{display:block}
+}
+@media(max-width:365px){
+ #rail .meterRow21{display:flex;gap:3px}
+ #rail .overview21 .race-portrait{display:none}
+}
+.commandGrid21 section>p{font-size:14px;line-height:1.46;color:#c3d8df}
+.commandGrid21 section>small{display:block;color:#a4c8cf;margin-top:7px}
+.help21 .planetFacts21{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.help21 .planetFacts21 dd{font-size:13px}

@@ -1,0 +1,17 @@
+#sky button.trace16{transform:translate(calc(-100% - 14px),calc(11px + var(--t16)));z-index:1;color:var(--c16);background:#0b182ced;border:1px solid #839fc378;padding:1px 2px;border-radius:5px;filter:drop-shadow(0 0 3px #040d21)}
+#sky button.trace16:hover{border-color:currentColor;z-index:7}
+.surveyPage16{overflow-wrap:anywhere}
+.surveyGroup16{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.surveyPlot16{display:block;width:100%;background:linear-gradient(155deg,#11213b,#050e1d);border:1px solid #38516f;border-radius:4px}
+.surveyList16{display:grid;gap:5px;max-height:285px;overflow:auto}
+.surveyList16 button.sensorRow16{display:grid;grid-template-columns:27px 27px minmax(0,1fr);align-items:center;gap:4px;text-align:left;padding:9px 7px;white-space:normal}
+.sensorRow16 b,.sensorRow16 span:first-of-type{color:var(--c16);text-align:center}
+.surveyPage16 small{display:block;font-size:13px;color:#b9cde1;margin-top:3px;font-weight:400}
+.surveyOffer16,.surveyDetail16,.sensorQuiet16{background:#0e1c30;border:1px solid #304967;border-radius:4px;padding:12px;margin-bottom:8px}
+.surveyOffer16{display:grid;grid-template-columns:46px minmax(0,1fr) auto;gap:12px;align-items:center}
+.surveyPage16 .barrow{margin:5px 0;flex-wrap:wrap}
+.surveyPage16 h3{margin-top:0}
+.surveyPage16 p{margin:7px 0 13px;font-size:14px}
+.surveyDetail16{border-left:3px solid #facd76}
+.surveyDetail16 b{color:#ffdf94}
+@media(max-width:790px){.surveyGroup16{grid-template-columns:minmax(0,1fr);gap:6px}.surveyOffer16{grid-template-columns:46px minmax(0,1fr)}.surveyOffer16 .barrow{grid-column:1/-1}.surveyPlot16{max-height:215px}.surveyList16{max-height:none}}

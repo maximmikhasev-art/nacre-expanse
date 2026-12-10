@@ -1,0 +1,18 @@
+.staff17{overflow-wrap:anywhere}
+.staff17 .polaction>div,.staff17 .polaction button,.staff17 .polbio>div,.staff17 .polroster{min-width:0}
+.staff17 .polaction{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.staff17 button{white-space:normal}
+.staff17 .polbrief{min-width:0}
+.staffTalent17,.staffRepute17,.staffChoice17 section,.staffMetrics17 span{border:1px solid #325573;background:linear-gradient(145deg,#102d43,#091b30);padding:10px 12px;border-radius:3px}
+.staffRepute17,.staffChoice17 b{color:#f4ce7a}
+.staffTalent17{color:#b7dbeb;margin:10px 0;font-size:14px}
+.staffTalent17>b{display:block;color:#84eddf;margin-bottom:4px}
+.staffBar17{height:5px;background:#273e56;margin:10px 0 6px}.staffBar17 i{display:block;height:100%;background:linear-gradient(90deg,#2c99b7,#83eedb)}
+.staffPosting17,.staffChoice17,.staffMetrics17{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:8px 0 12px}
+.staffPosting17{grid-template-columns:minmax(140px,1fr) 1.2fr;align-items:center;gap:15px}
+.staffPosting17 svg{display:block;width:100%;background:radial-gradient(circle at 75% 65%,#173545,#061424 62%);border:1px solid #345c79}
+.staffChoice17 section{display:flex;flex-direction:column;gap:5px;justify-content:space-between}
+.staffChoice17 button{font-size:14px;line-height:1.15;min-height:34px;padding:6px}
+.staffMetrics17{grid-template-columns:repeat(3,minmax(0,1fr))}
+.staffMetrics17 span{display:flex;justify-content:space-between;flex-wrap:wrap;font-size:14px;gap:6px}
+@media(max-width:620px){.staffPosting17,.staffChoice17{grid-template-columns:minmax(0,1fr)}.staffMetrics17{grid-template-columns:repeat(2,minmax(0,1fr))}.staff17 .polbio{flex-wrap:wrap;gap:8px}.staff17 .polbio p{font-size:14px}.staff17 .polroster{grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr))}.staff17 .polroster button.polmember{display:flex;flex-wrap:wrap;gap:5px;font-size:14px;padding:5px}.staff17 .polroster button.polmember .race-portrait{width:38px!important;height:38px!important}.staff17 .polroster button.polmember>span:last-child{flex:1;min-width:84px}.staff17 .polroster small{font-size:12px}}

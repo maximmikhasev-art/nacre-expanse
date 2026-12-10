@@ -1,0 +1,106 @@
+/* Expedition journal. Wide field photographs and a dated index share the
+   same scroll area. On short screens the chapter controls stay with the text. */
+#inside:has(>.journal25){padding:0;background:#09151f}
+.journal25{display:grid;grid-template-columns:minmax(0,2.65fr) minmax(218px,1fr);align-items:stretch;overflow-wrap:anywhere;--jline:#2a424d;--jsea:#a1dcd6;--jgold:#edcf98}
+.journalBody25,.journalIndex25,.journalPage25{min-width:0}
+.journalPage25{background:linear-gradient(115deg,#102434,#0b1926)}
+.journalArt25{display:flex;position:relative;isolation:isolate;width:100%;height:clamp(150px,29dvh,265px);overflow:hidden;justify-content:center;align-items:center;background-position:50% 46%;background-size:cover;background-color:#0d1724}
+.journalArt25::after{content:"";pointer-events:none;position:absolute;inset:0;box-shadow:inset 0 -15px 36px #0409185c;z-index:2;border-bottom:1px solid #c2d8e31c}
+.journalArt25.object25,.journalArt25.face25,.journalArt25.plate25{background-position:center 70%}
+.journalArt25.face25 .race-portrait,.journalArt25 .journalTech25{height:100%!important;width:auto!important;max-width:100%;display:block;aspect-ratio:1;box-shadow:none;border:0;border-radius:0;mask-image:linear-gradient(to right,transparent,#000 12% 88%,transparent)}
+.journalArt25.object25 .journalTech25{aspect-ratio:1.3}
+.journalArt25.plate25{background-color:#192d3b;background-blend-mode:screen}
+.journalPlate25{height:100%;width:100%;display:block;background:linear-gradient(168deg,#b7ecf411,#061d31a3),repeating-linear-gradient(0deg,#91c9d909 0 1px,transparent 1px 5px)}
+.journalPlate25 circle{filter:drop-shadow(0 0 4px #ecd59895)}
+.journalArt25.systems25{background-position:50% 70%;padding-left:18%}
+.journalSun25{position:absolute;right:88%;height:156%;aspect-ratio:1;top:50%;transform:translateY(-50%);border-radius:50%;background:radial-gradient(circle,#fffdeb 12%,var(--jsun) 87%);box-shadow:0 0 12px 2px #fffbeb,0 0 44px 2px var(--jsun),0 0 110px var(--jsun)}
+.journalOrbits25{display:flex;align-items:center;justify-content:space-evenly;gap:4%;width:100%;padding-right:6%;z-index:1}
+.journalOrbits25>span{max-width:var(--planet);flex:0 1 var(--planet);position:relative;min-width:0}
+.journalOrbits25>span:before{content:"";position:absolute;right:50%;top:-220%;height:540%;width:740%;border-right:1px solid #ccedff4a;border-radius:50%}
+.journalOrbits25>span:nth-child(even){transform:translateY(-19%)}
+.journalOrbits25>span img{width:100%!important;height:auto!important;image-rendering:auto;position:relative}
+.journalCopy25{padding:clamp(18px,2.2vw,29px) clamp(16px,2.8vw,41px) 23px}
+.journalStamp25,.journalIndex25>div,.journalPager25,.journalIndex25 footer{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.journalStamp25,.journalIndex25>div,.journalBrief25 small{color:var(--jsea,#a1dcd6);font:680 11px/1.35 var(--head);letter-spacing:.13em;text-transform:uppercase}
+.journalStamp25 time,.journalIndex25>div span,.journalIndex25 time{white-space:nowrap;color:#9ebac6;font:500 12px/1.1 "Consolas",monospace;letter-spacing:.03em}
+.journalPage25 h3{font:500 clamp(27px,2.8vw,42px)/1.12 Georgia,"Times New Roman",serif;letter-spacing:-.022em;color:#faecd3;margin:9px 0 13px}
+.journalCopy25 p{margin:0 0 14px;font:400 clamp(17px,1.53vw,22px)/1.5 Georgia,serif;color:#e6eceb;max-width:64ch;text-wrap:pretty}
+.journalCopy25 p.journalNote25{font:400 14px/1.5 var(--font);color:#acc2ce;max-width:76ch}
+.journalCopy25 .barrow,.journalIndex25 footer{margin:17px 0 0}
+.journalCopy25 .barrow button{font-size:14px;font-weight:600}
+.journalIndex25{background:#0b1924;border-left:1px solid var(--jline);padding:22px 16px 18px}
+.journalIndex25>div{margin:0 7px 16px}
+.journalIndex25>button{padding:12px 11px;display:block;width:100%;text-align:left;font:520 15px/1.3 var(--font);color:#cce0e6;background:transparent;border:0;border-top:1px solid var(--jline);border-radius:0}
+.journalIndex25>button[aria-current=true]{box-shadow:inset 2px 0 0 var(--jgold);background:linear-gradient(95deg,#2d383d,#152533);color:#ffedce}
+.journalIndex25>button:hover:not(:disabled){background:#19303e}
+.journalIndex25 time{display:block;margin:0 0 5px;font-size:11px}
+.journalIndex25 footer button{flex:auto;background:#122631;font-size:13px}
+.journalPager25{border-top:1px solid var(--jline);padding:9px clamp(7px,2vw,32px);gap:4px}
+.journalPager25 button{font-size:13px;color:#bddcde;border-color:transparent;background:transparent;padding:6px 9px}
+.journalThreads25{display:flex;align-items:stretch;flex-wrap:wrap;gap:1px;background:#28414a;border-top:1px solid var(--jline,#28414a)}
+.journalThreads25.local25{margin-top:9px;border:1px solid #3b5665}
+.journalThreads25 button{flex:1 1 190px;border:0;text-align:left;border-radius:0;padding:13px 18px;background:linear-gradient(115deg,#132b37,#0f2332)}
+.journalThreads25 button:hover:not(:disabled){background:#1e3948}
+.journalThreads25 button span,.journalThreads25 button small{display:block}
+.journalThreads25 button span{color:#f2dfb8;font-size:14px}
+.journalThreads25 button small{font-size:12px;font-weight:450;color:#add5da;margin-top:4px}
+button.journalBrief25{display:flex;align-items:center;gap:15px;min-width:0;width:100%;border:1px solid #3b5864;overflow:hidden;border-radius:4px;text-align:left;padding:0 12px 0 0;background:#102332;color:#f1e3c9;margin:0 0 10px;font-weight:500}
+.journalBrief25>.journalArt25{width:clamp(95px,23%,172px);align-self:stretch;flex:none;height:auto;min-height:120px}
+.journalBrief25 .journalArt25 .race-portrait,.journalBrief25 .journalArt25 .journalTech25{height:auto!important;width:100%!important;aspect-ratio:1;mask-image:none}
+.journalBrief25>span:nth-child(2){padding:12px 0;min-width:0;flex:auto;overflow-wrap:anywhere}
+.journalBrief25>span:nth-child(2)>span{display:block;color:#c9dbdf;font:400 14px/1.45 var(--font);margin-top:7px}
+.journalBrief25 strong,.journalBrief25 small{display:block}
+.journalBrief25 strong{font:500 22px/1.13 Georgia,serif;margin-top:4px}
+.journalBrief25 i{font-style:normal;color:#92d2d0;font-size:20px}
+button.journalBrief25.briefMini25{gap:9px;padding-right:8px;margin:7px 0}
+.briefMini25>.journalArt25{width:57px;min-height:59px}
+.briefMini25>span:nth-child(2){padding:8px 0}
+.briefMini25 small{font-size:10px;letter-spacing:.045em}
+.briefMini25 strong{font-size:16px;color:#fbebca;margin-top:3px}
+.journalArt25.mini25.systems25{padding-left:6%}
+.mini25 .journalOrbits25 span:nth-child(n+2){display:none}
+.mini25 .journalOrbits25{width:60%}
+.mini25 .journalSun25{height:115%;right:98%}
+@media(max-width:760px){
+ .journal25{display:block}
+ .journalArt25:not(.mini25){height:clamp(120px,28vw,200px)}
+ .journalIndex25{border:0;border-top:1px solid var(--jline);padding:16px}
+ .journalIndex25>button{display:grid;grid-template-columns:58px minmax(0,1fr);gap:5px;align-items:baseline;padding:10px 7px;font-size:14px}
+ .journalIndex25 time{margin:0}
+ .journalPager25{padding-block:6px}
+ .journalCopy25{padding:15px 16px}
+ .journalPage25 h3{font-size:26px}
+ .journalCopy25 p{font-size:17px;line-height:1.42}
+ .journalCopy25 p.journalNote25{font-size:13px}
+ .journalCopy25 .barrow button{flex:auto;padding-inline:8px}
+ .journalStamp25{font-size:10px;letter-spacing:.09em}
+ button.journalBrief25:not(.briefMini25){display:grid;grid-template-columns:1fr auto;gap:0 9px;padding:0 0 10px}
+ .journalBrief25:not(.briefMini25)>.journalArt25{grid-column:1 / -1;width:100%;height:106px;min-height:0}
+ .journalBrief25:not(.briefMini25)>span:nth-child(2){padding:12px 0 2px 12px}
+ .journalBrief25:not(.briefMini25) i{padding:0 10px 0 0}
+ .journalBrief25:not(.briefMini25) .journalArt25 .race-portrait,.journalBrief25:not(.briefMini25) .journalArt25 .journalTech25{width:auto!important;height:100%!important}
+}
+.journalPager25.single25{justify-content:center}
+.journalCopy25 button.gold{color:#10212b;text-shadow:none}
+.journalArt25.terrainScene25 .colonyScene25{z-index:0}
+@media(min-width:761px){
+ .journalDiptych25{display:grid;grid-template-columns:minmax(0,41%) minmax(0,1fr);align-items:center;min-height:335px}
+ .journalDiptych25 .journalArt25{height:auto;align-self:stretch;min-height:305px;background-position:center}
+ .journalDiptych25 .journalArt25.face25 .race-portrait,.journalDiptych25 .journalArt25 .journalTech25{width:100%!important;height:auto!important;aspect-ratio:1;mask-image:linear-gradient(0deg,transparent,#000 9% 91%,transparent)}
+ .journalDiptych25 .journalCopy25{padding:24px}
+ .journalDiptych25 .journalCopy25 h3{font-size:clamp(25px,2.5vw,36px)}
+ .journalDiptych25 .journalCopy25 p:not(.journalNote25){font-size:clamp(17px,1.5vw,21px)}
+ .journalDiptych25 .journalStamp25{letter-spacing:.07em}
+}
+
+.journalHome25{border-top:1px solid var(--jline);margin:23px 5px 0;padding:20px 0 0;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:14px}
+.journalHome25 strong,.journalHome25 small{display:block}
+.journalHome25 strong{font-size:17px;color:#f1ddb3}
+.journalHome25 small{font-size:13px;color:#adc3ce;margin-top:3px}
+.journalHome25 p{grid-column:1/-1;margin:0;color:#bbced5;font:400 17px/1.5 Georgia,serif}
+@media(min-width:761px) and (max-width:970px){.journalHome25 .race-portrait{width:60px!important;height:60px!important}}
+
+.journalIndex25>.journalFilter25{display:flex;justify-content:flex-start;flex-wrap:wrap;gap:3px;margin:0 0 11px}
+.journalFilter25 button{min-height:29px;border:1px solid transparent;border-radius:3px;padding:5px 7px;background:transparent;color:#c1d3dc;font-size:12px;text-transform:none;letter-spacing:0}
+.journalFilter25 button[aria-pressed=true]{background:#1c3742;color:#a8f4e2;border-color:#375f68}
+@media(max-width:760px){.journalFilter25 button{min-height:37px}}

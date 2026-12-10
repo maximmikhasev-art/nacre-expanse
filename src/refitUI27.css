@@ -1,0 +1,18 @@
+.refitPanel27{max-width:660px;margin:0 auto;overflow-wrap:anywhere}
+.refitShip27,.refitStop27{display:grid;grid-template-columns:92px minmax(0,1fr);align-items:center;column-gap:12px}
+.refitShip27> :first-child,.refitStop27> :first-child{justify-self:center;max-width:100%}
+.refitStop27{grid-template-columns:92px minmax(0,1fr) auto;margin-top:10px;padding-top:14px;border-top:1px solid #4a7074}
+.refitStop27 strong,.refitShip27 strong{font-size:19px;color:#e4f6f5}
+.refitTime27{color:var(--fleet-path);text-align:right;font-weight:650}
+.refitTime27 small{font-weight:400}
+.refitEstimate27{margin:15px 0 0;padding:10px 14px;border-left:2px solid var(--fleet-aqua);background:#17343f80}
+.refitEstimate27 b{color:var(--fleet-aqua)}
+.refitEstimate27 p{margin:3px 0}
+.fleetPage21.refitPanel27 .refitNote27{margin:12px 0;font-size:14px;color:var(--muted);line-height:1.5}
+@media(max-width:520px){
+ .refitShip27,.refitStop27{grid-template-columns:62px minmax(0,1fr);gap:10px}
+ .refitTime27{grid-column:1/-1;text-align:center}
+ .refitShip27 strong,.refitStop27 strong{font-size:16px}
+ .refitPanel27 .fleetReviewActions21{justify-content:space-between;gap:5px}
+ .refitPanel27 .fleetReviewActions21 button{padding-inline:10px}
+}

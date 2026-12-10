@@ -1,0 +1,210 @@
+/* The central pane is a continuous flow chart. The instrument rail keeps its
+   position while the player reads down a branch or examines another image. */
+#window10.wide10:has(.tree25){width:min(1320px,97vw);height:min(900px,95dvh);padding:0;border-radius:7px;background:#08151e}
+#window10:has(.tree25) .windowHead{min-height:58px;padding:8px 17px;background:linear-gradient(105deg,#172e3c,#0e202e 80%);border-bottom:1px solid #314855}
+#window10:has(.tree25) .windowHead>div{display:flex;align-items:baseline;gap:15px;flex-direction:row-reverse}
+#window10:has(.tree25) .windowHead h2{font-size:24px;letter-spacing:.01em}
+#window10:has(.tree25) .windowHead small{color:#94cacc;font-size:11px;letter-spacing:.13em}
+#inside:has(.tree25){display:flex;flex-direction:column;overflow:hidden;padding:0;border:0;background:#07121b}
+.tree25{--accent25:#82edde;--gold25:#ffd38c;--text25:#b7cdd5;display:flex;flex:1 1 auto;flex-direction:column;min-height:0;line-height:1.42;color:#eaf6f6}
+.tree25 :is(button,small,b,strong){text-shadow:none}
+.tree25 button{font-weight:590;border-radius:4px;color:#ceebf0;background:#142a39;border:1px solid #335162;box-shadow:none;padding:7px 11px;line-height:1.22}
+.tree25 button:focus-visible{outline:2px solid var(--gold25);outline-offset:1px}
+.tree25 button:hover:not(:disabled){background:#203e50;border-color:#79b8c6;color:white}
+.tree25 .toolbar25{display:flex;gap:18px;flex-wrap:nowrap;flex:none;align-items:center;padding:12px 20px;background:linear-gradient(95deg,#132734,#0b1b28);border-bottom:1px solid #2b4351}
+.tree25 .progress25{flex:1;min-width:0}
+.tree25 .now25{display:flex;flex-wrap:wrap;gap:1px 10px;align-items:center;text-align:left;padding:0;min-height:0;background:none;border:0}
+.tree25 button.now25:hover:not(:disabled){background:none;text-decoration:underline}
+.tree25 .now25 strong{font-size:15px;color:#e6f6f7;line-height:1.25}
+.tree25 .time25{font-size:13px;color:var(--text25);font-weight:400}
+.pilot25{display:inline-block;width:7px;height:7px;background:var(--accent25);border-radius:50%;box-shadow:0 0 8px #66edde80;flex:none}
+.pilot25.idle25{background:var(--gold25);box-shadow:0 0 8px #ffd38c60}
+.progress25 meter{display:block;width:100%;height:8px;accent-color:var(--accent25);margin-top:4px;background:none}
+.progress25 meter::-webkit-meter-bar{background:#233947;border:0}
+.progress25 meter::-webkit-meter-optimum-value{background:var(--accent25)}
+.progress25 meter::-moz-meter-bar{background:var(--accent25)}
+.tree25 .output25,.tree25 .saved25{flex:none;min-width:68px;font-size:17px;line-height:1.25;color:var(--accent25)}
+.tree25 .output25{padding-right:17px;border-right:1px solid #385463}
+.tree25 .saved25{text-align:right;color:#e2eeee}
+.tree25 .output25 small,.tree25 .saved25 small{font-size:12px;color:var(--text25)}
+.tree25 .scienceLinks25,.tree25 .orders25{display:flex;flex-wrap:wrap;align-items:center;gap:7px}
+.tree25 .scienceLinks25 button,.tree25 .orders25 button{font-size:13px}
+.tree25 .orders25{padding:4px 12px;background:#2b251d;color:var(--gold25);font-size:13px}
+.tree25 .work25{display:grid;min-height:0;grid-template-columns:clamp(165px,16vw,206px) minmax(0,1fr) clamp(310px,30vw,395px);grid-template-rows:minmax(0,1fr);flex:1}
+.tree25 .disciplines25{overflow:auto;display:flex;flex-direction:column;gap:4px;background:#0b1923;padding:10px 8px;border-right:1px solid #2d4754}
+.tree25 .discipline25{flex:none;display:flex;gap:11px;align-items:center;text-align:left;background:none;border:1px solid transparent;border-left:2px solid transparent;padding:clamp(9px,1.65vh,17px) 10px}
+.tree25 .discipline25[aria-pressed=true]{background:linear-gradient(90deg,#183c45,#122a36);border-color:#2d515b;border-left-color:var(--accent25);color:var(--accent25)}
+.tree25 .discipline25 svg{width:25px;height:25px;flex:none;color:#8db2c2}
+.tree25 .discipline25[aria-pressed=true] svg{color:var(--accent25)}
+.tree25 .discipline25 strong{display:block;font-size:14px}
+.tree25 .discipline25 small{margin-top:3px;font-weight:440;color:#93b3c2;font-size:12px}
+.tree25 .discipline25 .pilot25{margin-left:auto}
+.tree25 .path25{padding:0;display:flex;flex-direction:column;min-height:0;background:linear-gradient(160deg,#0b2030dc,#06101ce0),var(--nebula) center/cover}
+.tree25 .pathHead25{display:flex;align-items:center;justify-content:space-between;padding:11px 18px;border-bottom:1px solid #395262;background:#0f212fd9;gap:8px}
+.tree25 .pathHead25 h3{color:#ecf4f4;font-size:20px;font-weight:630}
+.tree25 .pathHead25 .jump25{background:none;font-size:12px;padding:4px 8px;min-height:30px;color:#9fdad7}
+.tree25 .branches25{overflow:auto;min-height:0;flex:1 1 auto;overscroll-behavior:contain;padding:0 clamp(11px,1.5vw,25px) 28px}
+.tree25 .branches25:focus-visible{outline:1px solid var(--accent25);outline-offset:-2px}
+.tree25 .tier25{--wire25:#537183;--stroke25:2px;display:flex;flex-direction:column;align-items:center;position:relative;isolation:isolate;padding:16px 0 0}
+.tree25 .tier25.past25{--wire25:#649592}
+.tree25 .tier25.open25{--wire25:#6fcabe}
+.tree25 .tier25:before{content:"";position:absolute;inset:0 auto auto calc(50% - 1px);width:var(--stroke25);height:18px;background:var(--wire25);z-index:-1}
+.tree25 .tier25:first-child:before{display:none}
+.tree25 .tierCaption25{position:relative;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:2px 10px;text-align:center;padding:6px 14px;border:1px solid var(--wire25);border-radius:3px;background:#102536;color:#deeaec;margin:0 auto;font-size:14px;z-index:1}
+.tree25 .tierCaption25 span{color:#b5cbd6;font-size:12px}
+.tree25 .open25 .tierCaption25{background:#123438;color:var(--accent25)}
+.tree25 .open25 .tierCaption25 span{color:#dcf5eb}
+.tree25 .fork25{--gap25:12px;display:grid;grid-template-columns:repeat(var(--count25),minmax(0,1fr));align-items:stretch;position:relative;width:100%;max-width:calc(var(--count25) * 222px);padding:25px 0 16px}
+.tree25 .fork25:before,.tree25 .fork25:after{content:"";position:absolute;left:var(--stem25);right:var(--stem25);height:var(--stroke25);top:12px;background:var(--wire25)}
+.tree25 .fork25:after{top:auto;bottom:0}
+.tree25 .tierCaption25:after{content:"";position:absolute;top:100%;left:calc(50% - 1px);width:var(--stroke25);height:15px;background:var(--wire25)}
+.tree25 .application25{display:flex;position:relative;align-self:stretch;flex-direction:column;padding:0;margin:0 calc(var(--gap25) / 2);text-align:left;min-height:0;border:1px solid #364e5f;background:linear-gradient(155deg,#15293a,#0e202d);border-radius:5px;line-height:1.22;box-shadow:0 4px 12px #0004}
+.tree25 .application25:before,.tree25 .application25:after{content:"";height:14px;position:absolute;width:var(--stroke25);left:calc(50% - 1px);bottom:100%;background:var(--wire25);pointer-events:none}
+.tree25 .application25:after{bottom:auto;top:100%;height:17px}
+.tree25 .tier25:last-child .fork25:after,.tree25 .tier25:last-child .application25:after{display:none}
+.tree25 .application25[data-status="Available"],.tree25 .application25[data-status="In progress"]{border-color:#4c877e}
+.tree25 .application25[aria-pressed=true]{border-color:var(--gold25);box-shadow:0 0 0 1px var(--gold25),0 0 13px #ecb35532;background:#242b31}
+.tree25 .application25[aria-pressed=true] .nodeWords25 b{color:#ffdfa5}
+.tree25 :is(.tileArt25,.detailArt25),.indexPlate25{display:block;width:100%;overflow:hidden;background-position:center;background-size:cover}
+.tree25 .tileArt25{height:clamp(64px,9.8vh,101px);border-radius:4px 4px 0 0;flex:none}
+.tree25 [data-status="Locked"] .tileArt25{filter:saturate(.65) brightness(.78)}
+.tree25 [data-status="By exchange"] .tileArt25{filter:saturate(.5) brightness(.68)}
+.tree25 .application25:hover .tileArt25,.tree25 .application25[aria-pressed=true] .tileArt25{filter:none}
+.tree25 .nodeWords25{display:flex;flex:1;flex-direction:column;gap:4px;padding:8px 9px 9px;justify-content:space-between;width:100%}
+.tree25 .nodeWords25 b{font-size:14px;color:#e0edf0;line-height:1.18;font-weight:620}
+.tree25 .nodeWords25 small,.tree25 .state25{display:flex;align-items:center;gap:5px;font-size:12px;color:var(--status25,#bccbdb);font-weight:500}
+.tree25 [data-status="Known"]{--status25:#9adeb4}
+.tree25 [data-status="Available"]{--status25:#7aebdd}
+.tree25 [data-status="In progress"]{--status25:#ffe09d}
+.tree25 [data-status="By exchange"]{--status25:#d1b7ee}
+.tree25 .blueprint25{display:flex;flex-direction:column;overflow:auto;border-left:1px solid #354f5d;background:linear-gradient(150deg,#112938,#0b1925 85%);overscroll-behavior:contain}
+.tree25 .blueprint25:focus{outline:none}
+.tree25 .hero25{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;min-height:clamp(174px,26vh,265px);flex:none;overflow:hidden;background:#09141e;padding:13px 16px 15px;gap:32px}
+.tree25 .detailArt25,.tree25 .hero25:after{position:absolute;inset:0;height:100%;z-index:-2}
+.tree25 .hero25:after{content:"";z-index:-1;background:linear-gradient(to top,#0e212f 0%,#07121cc7 24%,transparent 66%)}
+.tree25 .hero25 .state25{padding:4px 7px;border-radius:4px;border:1px solid #76899775;color:var(--status25,#e7edf6);background:#071620e8;font-weight:620}
+.tree25 .hero25 small{color:#abdfde;font-weight:550;letter-spacing:.03em;font-size:13px}
+.tree25 .hero25 h3{color:white;font-size:clamp(22px,2vw,29px);font-weight:690;line-height:1.1;letter-spacing:-.012em;margin-top:3px}
+.tree25 .copy25{padding:0 clamp(13px,1.4vw,20px) 18px;font-size:14px;line-height:1.48}
+.tree25 .copy25 p{margin:9px 0 12px;color:#dce8eb}
+.tree25 .fact25{color:#a9d2db;font-size:13px}
+.tree25 .eta25{margin:14px 0 9px;display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid #305062;padding-top:12px;font-size:13px;color:#c6dce3}
+.tree25 .eta25 b{font-size:16px;color:var(--gold25);flex:none}
+.tree25 .copy25 #researchCommit25{width:100%;border-color:#ffd98b;background:linear-gradient(135deg,#ffdb97,#eab967);border-radius:4px;min-height:44px;font-size:15px;color:#212425;font-weight:720;padding:10px}
+.tree25 .copy25 #researchCommit25:hover:not(:disabled){background:#ffdfa4}
+.tree25 .copy25 .help25{color:#adc2cc;font-size:13px}
+.tree25 .copy25 .acquired25{color:var(--accent25)}
+.tree25 .copy25 blockquote{margin:15px 0;padding:2px 0 2px 12px;border-left:2px solid #648c95;color:#b4cbd3;font:italic 15px/1.43 Georgia,serif}
+.tree25 .comparison25{margin:12px 0;padding:0;border-block:1px solid #2a4553}
+.tree25 .comparison25 summary{cursor:pointer;color:#a6d5d8;font-size:14px;font-weight:600;padding:10px 0}
+.tree25 .comparison25[open]{padding-bottom:12px}
+.tree25 .comparison25 .treeBench16{padding:8px;margin:0}
+.tree25 .comparison25 .treeModels16{grid-template-columns:1fr}
+.tree25 .comparison25 small{display:block}
+.tree25 .copy25 .barrow button{font-size:13px}
+.tree25 .gate25{margin:15px 0 8px;border-top:1px solid #32505e;padding-top:14px}
+.tree25 .gate25 b{color:#dfebef}
+.tree25 .requires25{list-style:none;margin:9px 0 10px;padding:0;position:relative}
+.tree25 .requires25 li{position:relative;padding:0 0 0 17px}
+.tree25 .requires25 li:before{content:"";position:absolute;left:2px;top:calc(50% - 3px);width:6px;height:6px;border-radius:50%;background:#6896a8}
+.tree25 .requires25 li:not(:last-child):after{content:"";position:absolute;left:4px;top:calc(50% + 3px);height:calc(100% - 6px);width:2px;background:#35596c}
+.tree25 .requires25 button{background:none;border:0;font-size:13px;text-align:left;color:#b7cfdb;font-weight:500;padding:4px;min-height:28px}
+.tree25 .requires25 li:first-child button{color:var(--accent25)}
+.tree25 .gate25 .firstOpen25{width:100%;background:#123e43;color:var(--accent25);border-color:#448786;padding:10px;margin-bottom:5px}
+.tree25 .back25{display:none}
+.rsScience .rsSearch{grid-template-columns:auto minmax(0,1fr)}
+.rsScience #rsFilter{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:5px}
+.rsScience #rsFilter button{font-size:13px;min-height:30px;padding:6px 8px}
+.rsScience #rsFilter button[aria-pressed=true]{background:#1a4f50;color:#9ef3e6;border-color:#62acaa}
+.rsScience button.rsRow{grid-template-columns:58px 29fr 21fr 32fr 18fr;align-items:center}
+.rsScience .indexPlate25{height:40px;border-radius:4px}
+@media(max-width:1130px){
+ .tree25 .work25{grid-template-columns:153px 1fr minmax(285px,30vw)}
+ .tree25 .discipline25{padding-inline:7px;gap:7px}
+ .tree25 .discipline25 svg{width:20px}
+ .tree25 .discipline25 strong{font-size:13px}
+ .tree25 .discipline25 .pilot25{display:none}
+ .tree25 .scienceLinks25{gap:4px}
+ .tree25 .scienceLinks25 button{font-size:12px;padding:6px}
+ .tree25 .branches25{padding-inline:8px}
+ .tree25 .fork25{--gap25:8px}
+ .tree25 .nodeWords25{padding:7px 6px}
+ .tree25 .nodeWords25 b{font-size:13px}
+ .tree25 .nodeWords25 small{font-size:11px}
+ .tree25 .tier25[style*="--count25:4"] .nodeWords25 small svg{display:none}
+}
+@media(max-width:980px){
+ .tree25 .work25{grid-template-columns:minmax(0,1fr) minmax(278px,34vw);grid-template-rows:auto minmax(0,1fr)}
+ .tree25 .disciplines25{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-column:1/-1;gap:2px;padding:4px 7px;border-bottom:1px solid #224456}
+ .tree25 .discipline25{padding:5px 7px;justify-content:center;min-height:32px}
+ .tree25 .discipline25 small{display:none}
+ .tree25 .discipline25 svg{height:18px}
+ .tree25 .toolbar25{padding:8px 12px;gap:12px}
+ .tree25 .output25{padding-right:10px}
+ .tree25 .scienceLinks25{max-width:45%}
+ .tree25 .time25{font-size:12px}
+ .tree25 .pathHead25{padding:6px 11px}
+}
+@media(max-width:735px){
+ #window10.wide10:has(.tree25){width:98vw;height:97dvh}
+ #window10:has(.tree25) .windowHead{min-height:44px;padding:4px 10px}
+ #window10:has(.tree25) .windowHead h2{font-size:19px}
+ #window10:has(.tree25) .windowHead small{font-size:10px}
+ #window10:has(.tree25) .windowHead>div{gap:9px}
+ .tree25 .work25{display:flex;flex-direction:column}
+ .tree25 .disciplines25{flex:none;gap:2px}
+ .tree25 .discipline25{justify-content:center;padding:6px 2px}
+ .tree25 .discipline25 svg{display:none}
+ .tree25 .discipline25 strong{font-size:12px}
+ .tree25 .toolbar25{display:grid;grid-template-columns:auto 1fr auto;gap:6px 8px}
+ .tree25 .saved25,.tree25 .output25{font-size:14px;min-width:0}
+ .tree25 .saved25 small,.tree25 .output25 small{font-size:11px}
+ .tree25 .now25 strong{font-size:13px}
+ .tree25 .now25{gap:5px}
+ .tree25 .time25{display:none}
+ .tree25 .scienceLinks25{grid-column:1/-1;max-width:none;gap:4px}
+ .tree25 .scienceLinks25 button{font-size:12px;padding:5px 6px;flex:1 1 auto;min-height:30px}
+ .tree25 .path25{flex:1}
+ .tree25 .pathHead25 h3{font-size:17px}
+ .tree25 .blueprint25{display:none}
+ .tree25.inspect25 .blueprint25{display:flex;flex:1;border-left:none}
+ .tree25.inspect25 :is(.path25,.disciplines25,.scienceLinks25){display:none}
+ .tree25 .blueprint25 .back25{display:flex;justify-content:space-between;align-items:center;gap:9px;padding:6px 12px;color:#a1bec7;background:#0a1c29;position:sticky;top:0;z-index:1}
+ .tree25 .hero25{min-height:clamp(157px,28vh,265px)}
+ .tree25 .tileArt25{height:clamp(60px,11.5vh,117px)}
+ .rsScience button.rsRow{grid-template-columns:54px minmax(0,1.4fr) minmax(0,1fr);gap:3px 7px;font-size:13px}
+ .rsScience .indexPlate25{grid-row:1/3;height:48px}
+}
+@media(max-width:480px){
+ .tree25 .branches25{padding-inline:4px}
+ .tree25 .fork25{--gap25:6px}
+ .tree25 .nodeWords25{padding:7px 5px}
+ .tree25 .nodeWords25 b{font-size:12px}
+ .tree25 .nodeWords25 small{font-size:11px;gap:3px}
+ .tree25 .tierCaption25{font-size:13px;gap:2px 6px;padding:5px 8px}
+ .tree25 .tierCaption25 span{font-size:11px}
+ .tree25 .tier25[style*="--count25:4"] .nodeWords25 b{font-size:11px}
+ .tree25 .tier25[style*="--count25:4"] .nodeWords25 small{font-size:10px}
+ .tree25 .tier25[style*="--count25:4"] .tileArt25{height:65px}
+ .tree25 .disciplines25{padding-inline:3px}
+ .tree25 .discipline25 strong{font-size:11px}
+}
+@media(max-width:370px){
+ .tree25 .discipline25{padding:5px 0;letter-spacing:-.025em}
+ .tree25 .discipline25 strong{font-size:10.5px}
+ .tree25 .scienceLinks25 button{font-size:11px;padding:5px}
+ .tree25 .nodeWords25 small svg{display:none}
+ .tree25 .hero25{min-height:145px}
+ .tree25 .copy25{font-size:13px}
+}
+@media(max-height:535px){
+ .tree25 .disciplines25{max-height:94px}
+ .tree25 .toolbar25{max-height:96px;overflow:auto}
+ .tree25 .orders25{max-height:54px;overflow:auto}
+ .tree25 .hero25{min-height:130px}
+}
+.tree25 .gate25 .firstOpen25{margin-top:10px}
+.tree25 .requires25 li:first-child button{color:#b7cfdb}
+.tree25 .chooseBench25{display:flex;flex:1 1 100%;gap:8px;align-items:center;justify-content:space-between}
+.tree25 .chooseBench25>span{flex:1;text-align:center;color:#dbebf4}
+.tree25 .chooseBench25 button{flex:none;width:35px;font-size:23px;line-height:1;padding:6px}

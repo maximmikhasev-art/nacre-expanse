@@ -1,0 +1,19 @@
+.relic18{color:#d0e2e9;font-size:14px;min-width:0;overflow-wrap:anywhere}
+.relic18 .rlIntro18,.relic18 .rlChoose18{display:grid;grid-template-columns:minmax(84px,122px) minmax(0,1fr);gap:16px;align-items:center;padding:15px;background:radial-gradient(ellipse at 4% 0,#254757,#12283b 55%,#0a182b);border:1px solid #42637c;border-radius:7px}
+.relic18 .rlIntro18>svg,.relic18 .rlIntro18>img{width:100%;height:auto;max-width:128px}
+.relic18 small{display:block;color:#8fbaca;font-size:12px;letter-spacing:.015em;line-height:1.4}
+.relic18 p{line-height:1.47;margin:.36em 0 .6em}
+.relic18 h3{font-size:17px;color:#dceff9;margin:4px 0;letter-spacing:.01em}
+.relic18 .rlIntro18 h3{font-size:22px;color:#ffdb91}
+.relic18 .rlChoose18{grid-template-columns:minmax(180px,1fr) auto auto;gap:12px;background:#0a1727;margin:12px 0;padding:11px 14px}
+.relic18 label{min-width:0;color:#9bbfce}
+.relic18 select{display:block;margin-top:4px;width:100%;min-width:0;max-width:100%;font:inherit;color:#dbf0ff;border:1px solid #436c82;background:#132b3d;padding:8px}
+.relic18 .rlStudy18{padding:14px 16px;border:1px solid #9c8050;background:linear-gradient(105deg,#382b1c,#101f2f);border-radius:6px}
+.relic18 .rlStudy18 small,.relic18 .rlHave18 h3{color:#ffda93}
+.relic18 .rlCards18{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:8px}
+.relic18 article{color:#a6bcc9;padding:12px;background:#0c1826;border:1px solid #263c4b;border-radius:5px;font-size:13px;min-width:0}
+.relic18 article.rlHave18{border-color:#4d7b83;background:linear-gradient(125deg,#183949,#0a1e31);color:#d4e7ef}
+.relic18 .rlHave18 small{color:#a3e1dd}
+.relic18 .rlHeading18,.relic18 .rlLine18{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;margin:13px 0 8px}
+.relic18 .rlFlag18{color:#ffda93;font-size:13px}
+@media(max-width:590px){.relic18 .rlChoose18{grid-template-columns:minmax(0,1fr) auto}.relic18 .rlChoose18 label{grid-column:1/-1}.relic18 .rlIntro18{grid-template-columns:1fr;gap:6px;padding:12px}.relic18 .rlIntro18>img,.relic18 .rlIntro18>svg{max-width:78px}.relic18 .rlIntro18 h3{font-size:19px}}

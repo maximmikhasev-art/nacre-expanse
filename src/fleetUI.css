@@ -1,0 +1,128 @@
+/* Ship detail and landfall panels. */
+.fx-panel{font-variant-numeric:tabular-nums;font-size:15px;line-height:1.34}
+.fx-panel small{display:block;color:var(--muted);font-size:13px;line-height:1.4;margin-top:2px}
+.fx-panel strong{font-size:16px;color:var(--ink)}
+.fx-heading,.fx-cargo,.fx-footer{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:7px}
+.fx-heading{margin:14px 0 4px;padding:6px 9px;border-left:2px solid #ad9663;color:var(--gold);background:#162b36;font-size:13px;font-weight:650}
+.fx-footer{justify-content:flex-end;margin:12px 0 3px}
+.fx-footer button:first-child{margin-right:auto}
+.fx-track{width:100%;margin:6px 0 1px;background:#091218;border:1px solid #456570;height:6px}
+.fx-track i{display:block;height:100%;background:linear-gradient(90deg,#358a97,#a2fcfd)}
+.fx-world{display:grid;align-items:center;gap:12px;grid-template-columns:46px minmax(0,1.3fr) minmax(0,1fr) auto;border-bottom:1px solid var(--line);padding:9px 6px}
+.fx-world:hover{background:#5e91cc18}
+.fx-cargo{padding:6px 12px;border-bottom:1px solid var(--line);font-size:14px}
+.fx-cargo b{color:var(--cyan);font-weight:650}
+.fx-landing{display:flex;align-items:center;gap:18px;padding:17px 13px;background:#101e27;border:1px solid var(--line);border-radius:7px}
+.fx-landing p{margin:8px 0 0}
+@media(max-width:610px){
+ .fx-world{grid-template-columns:42px minmax(0,1fr) auto}
+ .fx-world>div:nth-child(3){display:none}
+}
+
+/* Fleet register and route review share a small set of instrument panels. */
+.fleetPage21{--fleet-panel:#101e27;--fleet-border:#36545d;--fleet-pink:#f0a9c9;--fleet-aqua:#a6e4df;--fleet-path:#e1c381;color:var(--ink)}
+.fleetLedger21{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin:0 0 16px;border:1px solid var(--fleet-border);border-radius:8px;overflow:hidden;background:var(--fleet-border)}
+.fleetLedger21>span{display:grid;gap:3px;align-content:start;padding:10px 12px;background:var(--fleet-panel);font-size:13px;color:var(--muted)}
+.fleetLedger21 strong{font-size:17px;font-variant-numeric:tabular-nums;color:var(--fleet-aqua)}
+.fleetLedger21 small{font-size:12px}
+.fleetTools21,.fleetActions21{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.fleetTools21{justify-content:space-between;gap:10px;margin:0 0 16px}
+.fleetTabs21{display:flex;gap:5px;flex-wrap:wrap}
+.fleetTabs21 button.active{border-color:var(--fleet-aqua);background:#193b44}
+.fleetSelect21{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--muted)}
+.fleetSelect21 select{box-sizing:border-box;min-height:40px;max-width:min(100%,25ch);padding:6px 10px;color:var(--ink);background:#0b1a22;border:1px solid var(--fleet-border);border-radius:6px;font:inherit}
+.fleetSelect21 select:disabled{opacity:.65}
+.fleetSelect21 select option{color:#e8f4f2;background:#0b1a22}
+.fleetPage21 :is(select,summary,button,input):focus-visible{outline:2px solid var(--fleet-aqua);outline-offset:2px}
+.fleetRegisterSection21{margin:18px 0 0}
+.fleetRegisterSection21 h3,.fleetStep21 h3,.fleetCrewSummary21 h3{margin:0 0 8px;font:650 15px/1.3 var(--font);letter-spacing:.025em;color:#e9f5f0}
+.fleetCard21{display:grid;grid-template-columns:minmax(50px,92px) minmax(0,1fr) auto;align-items:center;gap:12px;padding:11px 12px;margin-bottom:7px;border:1px solid var(--fleet-border);border-radius:7px;background:var(--fleet-panel)}
+.fleetIdentity21:has(.fleetAlert21){border-left:2px solid #bf6790;padding-left:9px}
+.fleetGlyph21{display:flex;justify-content:center;align-items:center;min-width:0;color:var(--fleet-aqua);overflow:hidden}
+.fleetGlyph21>svg{max-width:100%;height:auto}
+.fleetNames21{overflow-wrap:anywhere}
+.fleetAlert21,.fx-panel small.fleetAlert21{margin:5px 0 0;color:var(--fleet-pink);font-size:13px}
+.fleetOrderHead21{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:13px 15px;border:1px solid #4a747c;border-radius:8px;background:linear-gradient(100deg,#172e38,#101d26 75%)}
+.fleetOrderHead21 strong{color:var(--fleet-aqua);font-size:17px}
+.fleetOrderHead21 p{margin:5px 0 0;color:var(--muted);font-size:13px}
+.fleetOrderGrid21{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:start;gap:12px;margin:12px 0}
+.fleetStep21{border:1px solid var(--fleet-border);border-radius:8px;background:var(--fleet-panel);padding:10px 12px;min-width:0}
+.fleetStepHead21{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.fleetStepHead21 h3{margin:0}
+.fleetStepHead21 span{margin-left:auto;color:var(--fleet-aqua);font-size:12px}
+.fleetText21{min-height:36px}
+.fleetPicks21{max-height:47vh;overflow:auto;display:grid;gap:5px}
+.fleetPick21{display:flex;align-items:center;min-width:0;padding-right:8px;color:var(--ink);border:1px solid #2c454f;border-radius:6px;background:#0c1921;overflow-wrap:anywhere}
+.fleetChoice27{flex:1;min-width:0;display:grid;grid-template-columns:20px 52px minmax(0,1fr);align-items:center;gap:7px;padding:8px;cursor:pointer}
+.fleetPage21 .fleetRefit27{padding:6px 10px;min-height:36px;font-size:13px;color:var(--fleet-aqua);border-color:#4e827f;background:#10272e}
+.fleetPage21 .fleetRefit27:hover:not(:disabled){background:#21474c;border-color:#87dbce}
+.fleetPage21 .fleetRefitTrip27{color:var(--fleet-path);overflow-wrap:anywhere}
+.fleetPick21>.fleetRefitTrip27{max-width:42%;text-align:right}
+.fleetPick21.chosen21{border-color:#527f84;background:#152f36}
+.fleetPick21:focus-within{box-shadow:inset 3px 0 var(--fleet-aqua)}
+.fleetPick21 input{height:17px;width:17px;margin:0;accent-color:#82dbca}
+.fleetPick21 strong{font-size:14px}
+.fleetPick21 small{font-size:12px}
+.fleetShipStat21{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.fleetDestination21{display:grid;gap:4px}
+.fleetDestination21 select{max-width:100%;width:100%}
+.fleetGuidance21{margin:9px 0 10px;color:var(--fleet-aqua);font-size:13px}
+.fleetDetails21{padding:5px 0 10px;border-top:1px solid var(--fleet-border);margin:10px 0 0}
+.fleetDetails21 summary{cursor:pointer;min-height:34px;padding:8px 3px;color:var(--fleet-aqua);font-weight:650}
+.fleetDetails21 .fleetActions21{margin-top:6px}
+.fleetReview21{border:1px solid #688c8c;border-radius:8px;padding:17px 16px;background:radial-gradient(ellipse at 10% 100%,#244d52a0,transparent 75%),#101d26}
+.fleetPath21{margin:0;color:var(--fleet-aqua);font:650 clamp(18px,2.4vw,27px)/1.2 var(--font)}
+.fleetPath21 span{color:var(--fleet-path);margin:0 3px}
+.fleetArrival21{font-weight:700;color:var(--fleet-path)}
+.fleetReview21 p:last-child,.fleetCrewSummary21 p:last-child{margin-bottom:0}
+.fleetCrewSummary21{padding:12px 0 15px;overflow-wrap:anywhere}
+.fleetCrewSummary21 p{margin:6px 0}
+.fleetReviewActions21{justify-content:space-between;border-top:1px solid var(--fleet-border);padding-top:12px}
+.fleetPickerRow21{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 10px;margin:6px 0;background:var(--fleet-panel);border:1px solid var(--fleet-border);border-radius:6px}
+.fleetRelocate21{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.fleetRelocate21 .fleetSelect21{display:grid;gap:4px}
+.fleetRelocate21 select{max-width:100%;width:100%}
+.fleetEmpty21{border:1px dashed var(--fleet-border);padding:12px 15px;border-radius:6px;color:var(--muted)}
+@media(max-width:880px){
+ .fleetOrderGrid21{grid-template-columns:minmax(0,1fr)}
+ .fleetPicks21{max-height:34vh}
+}
+@media(max-width:520px){
+ .fleetLedger21>span{padding:7px;font-size:11px}
+ .fleetLedger21 strong{font-size:14px}
+ .fleetCard21{grid-template-columns:53px minmax(0,1fr);gap:7px;padding:8px}
+ .fleetCard21>.fleetActions21{grid-column:2}
+ .fleetChoice27{grid-template-columns:20px minmax(0,1fr);gap:5px;padding:7px}
+ .fleetChoice27>.fleetGlyph21{display:none}
+ .fleetPage21 .fleetRefit27{font-size:12px;padding:5px 8px;max-width:44%}
+ .fleetShipStat21{white-space:normal}
+ .fleetReview21{padding:11px}
+ .fleetReview21 p{margin:6px 0}
+}
+/* Reachable systems and survey crews use a small, keyboard-operable index. */
+.chartShelf25 [hidden]{display:none!important}
+.chartShelf25,.chartChoices25,.chartFilter25{display:grid;gap:5px;min-width:0}
+.chartFilter25{grid-template-columns:minmax(80px,1fr) 33px auto 33px;align-items:center}
+.chartFilter25 input,.chartFilter25 button{padding:4px 7px;min-width:0;min-height:32px;font-size:13px;background:#081725;border:1px solid #345163;border-radius:4px;color:#eef6f2}
+.chartFilter25 input::placeholder{color:#a6c4c8}
+.chartFilter25 button{font-size:18px;line-height:1}
+.chartFilter25 output{font-size:12px;color:#accbd2;padding-inline:3px}
+.chartChoices25 button{display:flex;align-items:center;gap:8px;min-width:0;padding:5px 8px;background:#0b1825;border:1px solid #2e495b;border-radius:4px;color:#e2ecf2;text-align:left;font-size:13px;line-height:1.2}
+.chartChoices25 button:hover:not(:disabled){border-color:#6ac8c3;background:#173646}
+.chartChoices25 button[aria-pressed=true]{border-color:#69c6bf;background:#15323e;color:#b2f5e9;box-shadow:inset 2px 0 #7bdcd0}
+.chartChoices25 button>span{display:flex;align-items:baseline;gap:5px;flex-wrap:wrap;min-width:0;overflow-wrap:anywhere}
+.chartChoices25 button>i{flex:none;width:9px;height:9px;border-radius:50%;background:var(--star-color);box-shadow:0 0 7px var(--star-color)}
+.chartChoices25 button small{font-weight:450;font-size:12px;margin:0;color:#a5bfcb}
+.chartChoices25 button>small{margin-left:auto;color:#d4e4e1;text-align:right;white-space:nowrap}
+.chartChoices25 button:disabled>small{white-space:normal}
+.chartShelf25.scoutShelf25 .chartChoices25{grid-template-columns:repeat(4,minmax(0,1fr))}
+.chartShelf25.scoutShelf25 .chartFilter25{max-width:350px}
+.chartShelf25.scoutShelf25 button[data-nav-item]{display:grid;grid-template-columns:46px minmax(0,1fr);column-gap:7px;row-gap:0}
+.chartShelf25.scoutShelf25 .miniVessel25{grid-row:1/3}
+.chartShelf25.scoutShelf25 button>small{margin:1px 0 0;text-align:left;white-space:normal;overflow-wrap:anywhere}
+@media(max-width:800px){.chartShelf25.scoutShelf25 .chartChoices25{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){
+ .chartShelf25.scoutShelf25 button[data-nav-item]{grid-template-columns:34px minmax(0,1fr);font-size:12px;gap:3px;padding:4px}
+ .chartShelf25.scoutShelf25 button>small{font-size:11px}
+ .chartShelf25.scoutShelf25 .miniVessel25 svg{max-width:34px}
+}

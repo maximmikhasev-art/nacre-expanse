@@ -1,0 +1,15 @@
+.popGroup14,.popIntegration14,.popOrder14{margin:7px 0;border:1px solid var(--ec-br);background:var(--ec-bg);padding:10px}
+.popGroup14{display:grid;grid-template-columns:64px minmax(130px,1fr) minmax(350px,2.4fr);align-items:center;gap:14px}
+.popGroup14 b,.popOrder14 b{color:var(--ec-warm);overflow-wrap:anywhere}
+.popGroup14 small{margin:2px 0}
+.popGroup14 .popWaiting14,.popIntegration14{color:#ffd891}
+.popGroup14 .popUnits14{color:#a4dbea;font-variant-numeric:tabular-nums}
+.popJobs14{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin:7px 0}
+.popJobs14 button{padding:7px 3px;font-size:14px}
+.popIntegration14 .ecTrack{margin:7px 0 4px}
+.popOrder14{text-align:center;border-color:#ae8e55}
+@media(max-width:680px){
+ .popGroup14{grid-template-columns:64px minmax(0,1fr);gap:6px 14px}
+ .popGroup14>div:last-child{grid-column:1/-1}
+ .popJobs14 button{font-size:12px}
+}

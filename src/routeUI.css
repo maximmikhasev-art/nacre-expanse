@@ -1,0 +1,28 @@
+.bearing13{position:absolute;pointer-events:none;right:62%;bottom:55%;color:#ffda8e;font:800 25px/1 Georgia;text-shadow:0 0 8px #ffd066}
+.signals13{display:grid;gap:3px;min-width:0}.signals13 button{width:100%;padding:6px 8px;white-space:normal;font-size:13px}.faction10 strong{overflow-wrap:anywhere}
+.atlas13{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(255px,1fr);gap:18px;margin:13px 0}.plot13{position:relative;isolation:isolate;aspect-ratio:28/18;background:linear-gradient(#01061377,#051226a0),var(--nebula) center/cover;border:1px solid #50617a;box-shadow:inset 0 0 26px #020714;border-radius:6px}.plot13 svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.plot13 .pin13{position:absolute;transform:translate(-50%,-50%);width:23px;height:23px;min-height:0;min-width:0;border:0;background:transparent;box-shadow:none;padding:0;border-radius:100%;display:grid;place-items:center;opacity:1}.plot13 .pin13 i{height:6px;width:6px;border-radius:50%;background:var(--glow);opacity:.52;box-shadow:0 0 7px var(--glow)}.plot13 .possible13{border:1px solid #84e5ee73;z-index:2}.plot13 .possible13 i,.plot13 .start13 i{opacity:1;height:10px;width:10px}.plot13 .start13{outline:2px solid #62dee8}.pin13 small{position:absolute;top:25px;color:#b5f8ff;font-weight:700}.pin13 em{position:absolute;color:#ffdb85;font-size:22px;bottom:60%;left:73%}.plot13 .stop13{background:#ffe4a0;color:#132243;box-shadow:0 0 9px #ffcc6478;font-size:14px;font-weight:bold;z-index:3}.plot13 .stop13 i{display:none}.plot13 .pin13:enabled:hover,.plot13 .pin13:focus-visible{outline:2px solid white}
+.sheet13{min-width:0}.sheet13 h3{margin:0 0 4px}.leg13{display:flex;gap:11px;align-items:center;padding:7px 0;border-bottom:1px solid #40516b}.leg13>b{font:21px Georgia;color:#ffda90}.leg13 div{flex:1}.leg13 small{display:block;margin-top:3px;color:#9fc1d6}.sheet13 .barrow{margin-top:12px}.leg13 button{padding:3px 8px;min-height:22px}.surveyors13{max-height:82px;overflow-y:auto}.atlas13 .sub{line-height:1.4}
+@media(max-width:800px){.atlas13{grid-template-columns:1fr}.plot13{width:min(100%,560px);margin:auto}.sheet13 .barrow{padding-top:3px}.plot13 .pin13{width:19px;height:19px}.mt10 button{padding:5px 7px;font-size:12px}}
+@media(max-width:620px){.mt10 button{padding:5px 5px;font-size:11px}#mapDate{right:5px}#mapTools{left:5px}}
+@media(max-width:370px){#mapTools button:last-child{display:none}}
+
+.fleetPage21 .atlas13{align-items:start}
+.fleetPage21 .plot13{border-color:#4b6d75;box-shadow:none}
+.plot13 span.pin13{pointer-events:none}
+.plot13 .possible13{border-color:#92dcd180}
+.fleetPage21 .plot13 .stop13{background:#e8cc91;color:#102429;box-shadow:none}
+.surveyPlan21 .fleetActions21{margin-top:9px}
+.surveyTimeline21{display:grid;gap:1px;margin:0 0 12px;padding-left:30px;border:1px solid #2d4650;border-radius:5px;background:#0b1921}
+.surveyTimeline21 li{padding:7px 8px 7px 2px}
+.surveyTimeline21 li+li{border-top:1px solid #2d4650}
+.surveyTimeline21 li::marker{color:#edcb8d;font-variant-numeric:tabular-nums}
+.fleetPage21 .atlas13 .plot13{overflow:hidden;min-width:0}
+.fleetPage21 .surveyPlan21 h4{font-family:var(--font);font-size:13px;color:#bcdadf;margin:8px 0}
+.fleetPage21 .surveyPlan21 .fleetActions21 button{font-size:13px;padding:7px 9px}
+.fleetPage21 .surveyPlan21 .fleetActions21 .gold{flex:auto}
+.fleetPage21 .surveyTimeline21 strong{font-size:14px}
+.fleetPage21 .surveyTimeline21 small{font-size:12px}
+.fleetPage21 .plot13 button.pin13:focus-visible{outline:2px solid #fff;z-index:6}
+/* Centered chart pins must not jump under the pointer on mousedown. */
+.fleetPage21 .plot13 button.pin13:is(:active,:hover,:focus){transform:translate(-50%,-50%)}

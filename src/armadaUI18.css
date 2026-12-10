@@ -1,0 +1,11 @@
+#sky button.patrol14.pin18{transform:translate(calc(-100% - 8px - var(--offset)),calc(-100% - 8px - var(--raise)))}
+.armadas18{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:10px;margin:10px 0 15px}
+.watch18{background:linear-gradient(120deg,#151f38,#0a172a);border:1px solid #415675;padding:14px;display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;align-items:start}
+.watch18.chosen18{border-color:#e2bc74;box-shadow:inset 0 0 12px #ddbd6120}
+.watch18 .flag18{aspect-ratio:.86;display:grid;place-items:center;clip-path:polygon(0 0,100% 0,100% 75%,50% 100%,0 75%);color:#1a2142;font:700 1.4rem Georgia,serif;background:linear-gradient(115deg,#fff2c8,#c9904d);padding-bottom:5px}
+.watch18 .meta18{font-size:12px;color:#b6bcd8;letter-spacing:.045em;text-transform:uppercase}
+.watch18 h3{margin:.4rem 0;color:var(--gold);font:600 1.3rem Georgia,serif}
+.watch18 p,.watch18 small{margin:5px 0 11px;color:#b9c6d8;font-size:14px;overflow-wrap:anywhere}
+.watch18 .barrow{gap:5px;flex-wrap:wrap}.watch18 button{white-space:normal;max-width:100%;font-size:14px}
+.support18{font-size:14px;color:var(--cyan);margin-top:9px;padding-top:8px;border-top:1px solid #304762}.support18 summary{cursor:pointer}
+@media(max-width:470px){.watch18{padding:10px;gap:8px;grid-template-columns:25px minmax(0,1fr)}.watch18 .flag18{font-size:17px}}

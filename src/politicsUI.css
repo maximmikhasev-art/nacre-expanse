@@ -1,0 +1,343 @@
+.polwrap{font-size:15px;line-height:1.4;font-variant-numeric:tabular-nums}
+.polwrap p{margin:.55em 0}.polwrap h3{font-size:24px;color:var(--gold);margin:0 0 4px}.polwrap h4{color:var(--gold);margin:13px 0 3px}
+.polwrap small{display:block;font-size:13px;color:var(--muted);line-height:1.3;margin:2px 0}
+.polnav{margin-bottom:12px}.polnav .credits{margin-left:auto;font-weight:bold;font-size:17px}
+.polgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.polgrid .box{display:grid;grid-template-columns:110px minmax(0,1fr);align-items:center;gap:10px 14px;padding:13px;min-height:161px;background:linear-gradient(120deg,#192942,#0a1121 75%);box-shadow:inset 0 0 12px #020617}
+.polgrid .polcourt{border-left:3px solid var(--envoy)}
+.polcourt>.barrow{grid-column:1/-1}.polcourt button{flex:1}.polamb strong,.polidentity strong{font-size:22px;line-height:1.1;color:var(--envoy);font-weight:700}
+.polface,.polportrait{display:flex;justify-content:center;align-items:center}
+.polstatic,.polvoid{display:grid;place-items:center;border:1px solid var(--line);background:repeating-linear-gradient(0deg,#060d1a 0 2px,#111e32 2px 3px);font-size:40px;color:#738eb4;box-shadow:inset 0 0 14px #02040a}
+.polstatic{height:108px}.polvoid{height:42px;font-size:23px}
+.polrel{font-size:14px;color:var(--ink);margin:7px 0 10px}
+.polmeter{position:relative;height:8px;margin-top:5px;box-shadow:0 1px 0 #304463,inset 0 1px 2px #000;background:linear-gradient(90deg,#93312b,#bb6937,#e0c883,#569d88,#1898a1)}
+.polmeter i{position:absolute;display:block;top:-3px;width:4px;height:14px;background:white;box-shadow:0 0 4px #000;transform:translateX(-50%)}
+.poltip{padding:8px 0 0}
+.polaudience,.polleaders{display:grid;grid-template-columns:minmax(216px,26%) minmax(0,1fr);gap:14px;align-items:start}
+.polamb{padding:15px 12px 12px;background:radial-gradient(ellipse at 50% 10%,#314465,#121d32 56%,#080d1a);border:1px solid var(--line);border-top:3px solid var(--envoy);text-align:center}
+.polportrait{margin-bottom:12px}.polamb p{font:italic 17px/1.4 Georgia,serif;color:#e3dfcd;margin:16px 0}.polamb button{width:100%}
+.polwrap .polterms{padding:0 13px}
+.polaction,.polstat{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+.polstat{margin-bottom:8px}.polaction:last-child{border:0}.polaction .sub{font-size:14px;margin-top:2px}.polaction button{min-width:100px;max-width:195px;flex:0 0 auto;font-size:14px;white-space:normal;height:auto}
+.polrequest{border-left:3px solid var(--gold);background:linear-gradient(90deg,#392d20,#211f25);color:var(--gold);padding:10px 12px;margin:9px 0}
+.polrequest .barrow{margin-top:8px}.poltech{padding:11px 0}.polexchange{display:grid;grid-template-columns:1fr 1fr auto;align-items:end;gap:10px;margin-top:6px}
+.polexchange label{min-width:0;font-size:13px;color:var(--muted)}.polexchange select{display:block;margin-top:3px;background:#0d182d;color:#c6eff8;font:inherit;font-size:14px;padding:7px;width:100%;border:1px solid var(--line)}
+.polbrief{padding:12px}.polterms .polbrief{padding:13px 0}.polbrief .barrow{margin:7px 0}
+.polleaders{grid-template-columns:minmax(242px,32%) minmax(0,1fr)}
+.polroster{display:grid;gap:6px}.polwrap button.polmember{white-space:normal;height:auto;display:grid;grid-template-columns:60px minmax(0,1fr);align-items:center;text-align:left;padding:6px 9px;gap:10px;font-size:16px}.polmember small{font-weight:400;letter-spacing:normal;text-transform:none}
+.polbio{display:flex;gap:15px;align-items:center}.polbio>span:first-child{flex-shrink:0}.polbio p{font:italic 16px/1.35 Georgia,serif}
+.polwrap .polcouncil{padding:8px 15px 15px}.poldelegate{display:grid;grid-template-columns:47px minmax(125px,1.3fr) 1fr .55fr 1fr;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:6px 0}.poldelegate .credits{font-weight:bold;font-size:20px}.polheads{font-size:13px;letter-spacing:.04em;color:var(--gold);text-transform:uppercase}
+@media(max-width:770px){.polgrid{grid-template-columns:1fr}.polaudience,.polleaders{grid-template-columns:minmax(0,1fr)}.polroster{grid-template-columns:repeat(auto-fit,minmax(185px,1fr))}.polexchange{grid-template-columns:1fr}.poldelegate{font-size:13px;grid-template-columns:1fr 68px 36px 1fr;gap:7px}.poldelegate>:first-child{display:none!important}.polheads{font-size:10px}.polaction button{max-width:117px}.polnav .credits{font-size:14px}.polbio{flex-wrap:wrap}.polwrap .polterms{padding:0 8px}.polamb{display:grid;grid-template-columns:105px 1fr;gap:0 12px;text-align:left;align-items:center}.polportrait{grid-row:1/4;overflow:hidden;margin:0}.polportrait>span{max-width:104px;max-height:104px}.polamb p,.polamb button{grid-column:1/-1}.polamb p{margin:9px 0}.polgrid .box{padding:8px;gap:7px}.polidentity strong{font-size:19px}}
+.polnav{flex-wrap:wrap}.polwrap .polnav button{padding-left:10px;padding-right:10px}
+.polintel{display:grid;grid-template-columns:52px minmax(110px,1fr) auto;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.polintel:last-child{border:0}.polintel strong{min-width:24px;text-align:center;font-size:19px}
+.poltech .polexchange{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);align-items:center}
+#polquote{display:flex;justify-content:space-between;align-items:center;gap:9px;flex-wrap:wrap}
+.polfields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:0 3px 14px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.poltabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+.poltabs button{white-space:normal;min-height:35px;height:auto;font-size:14px}
+.polstat{flex-wrap:wrap}.polbrief,.polaction>*{min-width:0}.polbrief{overflow-wrap:anywhere}
+@media(max-width:770px){.polintel{grid-template-columns:52px minmax(0,1fr)}.polintel .barrow{grid-column:1/-1;flex-wrap:wrap}.polintel .barrow>button{flex:1;padding:6px}.poltech .polexchange{grid-template-columns:1fr}.polwrap .polnav button{padding:7px;font-size:14px}.polfields{gap:8px;font-size:13px}.poltabs button{font-size:12px;padding:6px}.polbrief .polbio>div{min-width:0}.polwrap .polaction{overflow-wrap:anywhere}}
+.polwrap small.polin13,.polinvite13>small:first-child{color:var(--gold);font-weight:700}
+.polinvite13{overflow-wrap:anywhere}.polinvite13>small:first-child{margin-bottom:6px;letter-spacing:.04em;text-transform:uppercase;font-size:12px}
+.polinvite13>p{font:italic 17px/1.38 Georgia,serif;color:#f1ead3}.polinvite13>.barrow{flex-wrap:wrap;margin-bottom:8px}
+.polcounter13{border-top:1px solid #8d6d42;padding-top:8px;color:var(--aqua)}.polcounter13 button{margin-top:7px}
+.polidentity,.polterms{min-width:0;overflow-wrap:anywhere}.polinvite13 button{height:auto;white-space:normal}
+.polborders14{display:grid;grid-template-columns:1fr 1.1fr;gap:14px;align-items:start}
+.polborders14 button,.polcourt>.barrow button{height:auto;white-space:normal}
+.polborders14 .polstat .barrow{margin:0}
+.polcourt>.barrow{gap:5px}.polcourt>.barrow button{padding-inline:7px;font-size:14px}
+.polworld14{display:flex;align-items:center;gap:12px;padding:5px 0;border-bottom:1px solid var(--line)}
+.polworld14>span{margin-left:auto;white-space:nowrap;color:var(--cyan)}
+.polsettle14{margin-top:14px;padding:12px;background:linear-gradient(105deg,#142944,#0b182b);border-left:3px solid #75adc5}
+.polsettle14 label{display:block;color:var(--muted);font-size:14px}
+.polsettle14 select{display:block;width:100%;margin-top:6px;padding:7px;border:1px solid var(--line);background:#0d182d;color:#c6eff8;font:inherit}
+@media(max-width:770px){.polborders14{grid-template-columns:minmax(0,1fr);gap:9px}.polcourt>.barrow button{flex:1 1 40%}.polborders14 .polbrief{padding:9px}}
+.polStation15{padding:10px 0;border-top:1px solid var(--line);scroll-margin:10px}
+.polStation15 .polintel{border:0;padding:0}.polStation15 .polintel>.barrow{margin:0}
+.polDuty15{padding-left:62px}.polDuty15>.barrow button{font-size:14px;padding:6px 12px}
+.polBonus15,.polOfferHead15{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.polBonus15{font-size:14px;color:var(--muted)}.polBonus15 b{color:var(--cyan)}
+.polMove15{display:flex;align-items:end;gap:8px;margin:10px 0 6px}
+.polMove15 label{font-size:14px;color:var(--muted);display:block;min-width:0;flex:1}
+.polMove15 select{display:block;margin-top:3px;background:#091628;color:var(--cyan);border:1px solid var(--line);padding:7px;font:inherit;min-height:34px;width:100%}
+.polamb button+button{margin-top:7px}
+.polOfferHead15{padding:12px;background:linear-gradient(115deg,#192f48,#0a1426);border:1px solid var(--line);margin-bottom:12px}
+.polOfferHead15>div:first-of-type{flex:1;min-width:120px}.polOfferHead15 .polrel,.polOfferHead15 h3{margin:0}
+.polOffers15{display:grid;gap:12px;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:start}
+.polOffers15 .polbrief{min-width:0}.polOffers15 .barrow button{flex:1;padding:6px 8px;font-size:14px;white-space:normal}
+.polOffers15 .polaction{font-size:14px}.polOffers15 .polaction button{padding:5px 7px}
+.polLedger15{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;margin:10px 0;background:#33425a}
+.polLedger15>div{padding:8px 10px;background:#0b1a2c}
+@media(max-width:770px){.polDuty15{padding:0}.polOffers15{grid-template-columns:1fr}.polDuty15>.barrow button{flex:1;padding:6px;font-size:13px}.polOfferHead15{gap:8px;padding:8px}.polOfferHead15 .race-portrait{width:48px!important;height:48px!important}.polMove15 button{padding-inline:9px}.polOffers15 .polaction>div{min-width:0}}
+
+.polWork21{max-width:810px;margin:0 auto}
+.polNav21{margin:0 0 14px}
+.polNav21 .polnav{margin:0}
+.polNav21 .polReveal21{margin-top:6px}
+.polNav21 .polReveal21 .barrow{margin-top:0}
+.polContacts21{display:grid;gap:7px}
+.polContact21{
+ display:grid;
+ grid-template-columns:auto minmax(0,1fr) auto auto;
+ align-items:center;
+ gap:10px;
+ padding:10px 12px;
+ border:1px solid #354e58;
+ border-left:2px solid var(--envoy,#92d8d1);
+ border-radius:5px;
+ background:#11232d;
+}
+.polContact21>div{min-width:0;overflow-wrap:anywhere}
+.polContact21 .race-portrait{box-shadow:none;border-radius:5px}
+.polContact21 strong{display:block;color:#eef3f0;font-size:16px;line-height:1.16}
+.polWork21 button{overflow-wrap:anywhere;white-space:normal}
+.polStanding21{
+ align-self:center;
+ color:var(--cyan);
+ font:600 14px/1.1 Consolas,monospace;
+ padding:6px 8px;
+ border:1px solid #36555c;
+ border-radius:5px;
+}
+.polContact21 button{font-size:14px;min-height:40px}
+.polLead21{
+ padding:14px 16px;
+ margin:9px 0;
+ background:#0e202a;
+ border:1px solid #39535d;
+ border-left:3px solid var(--gold);
+}
+.polLead21>h3{margin:0;font-size:21px}
+.polLead21 p{color:#d0dfe1}
+.polLead21 .polstat{margin:0}
+.polResult21{
+ padding:9px 12px;
+ border:1px solid #315a5b;
+ background:#122a32;
+ color:#c5ebe4;
+}
+.polAudience21{
+ grid-template-columns:auto minmax(0,1fr) minmax(103px,28%);
+ gap:12px;
+}
+.polAudience21 .polrel{margin:0}
+.polReveal21>div{padding:1px 5px 8px}
+.polReveal21>div.barrow{padding:0 4px 9px}
+.polReveal21 .polaction button{min-height:40px}
+.polWork21 .polrequest{
+ border-radius:4px;
+ background:linear-gradient(100deg,#2f2525,#151d29);
+}
+.polSelectGo21{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:8px}
+.polBallot21{padding:7px 0 13px}
+@media(max-width:560px){
+ .polContact21{gap:6px 9px;padding:8px 9px;grid-template-columns:auto minmax(0,1fr) auto}
+ .polContact21>button{grid-column:2/-1;width:100%}
+ .polAudience21{grid-template-columns:auto minmax(0,1fr)}
+ .polAudience21 .polrel{grid-column:2}
+ .polLead21{padding:10px 11px}
+ .polSelectGo21{grid-template-columns:minmax(0,1fr)}
+}
+/* Diplomatic channels and portrait stage */
+.polDirectory25,.polAudience25{max-width:1088px;margin-inline:auto}
+.polwrap .polNav21{margin-bottom:11px}
+.polwrap .polNav21 .polReveal21{border-top:none}
+.polwrap .polNav21 .polReveal21 summary{font-size:13px;padding:4px 2px;color:#a7c4c8}
+.polwrap .polNav21 .polReveal21[open] summary{margin-bottom:6px}
+.polwrap .polNav21 .polnav{gap:6px}
+.polwrap .polNav21 .polnav button,.polTop25 button{font-size:14px;min-height:35px;padding:6px 10px}
+.polContact21:has(button:focus-visible){outline:2px solid #98e1d9;outline-offset:1px}
+.polDirectory25 .polContacts21{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.polDirectory25 .polContact21{
+ position:relative;isolation:isolate;overflow:hidden;grid-template-columns:minmax(112px,37%) minmax(0,1fr);
+ border:1px solid #405763;background:radial-gradient(ellipse at 10% 0%,#23424f,transparent 95%),#0b1623;
+ align-items:stretch;gap:0;padding:0;border-radius:5px
+}
+.polDirectory25 .polContact21:only-child{grid-column:1/-1;grid-template-columns:minmax(168px,36%) minmax(0,1fr)}
+.polDirectory25 .polContact21>.race-portrait{
+ border-radius:0;box-shadow:none;border:0;width:100%!important;height:auto!important;
+ aspect-ratio:1;align-self:center;min-width:0
+}
+.polDirectory25 .polContact21>div{padding:13px 17px 13px 15px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.polDirectory25 .polContact21 strong{font-size:clamp(21px,2.4vw,28px);font-family:var(--head);color:#fff4da;margin-bottom:4px}
+.polContact21 .polName25{font-size:15px;color:#e2eff0}
+.polDirectory25 .polContact21 :is(.credits,.alarm10){color:var(--gold)}
+.polDirectory25 .polContact21 .alarm10{color:#ffb6a7}
+.polCall25{margin-top:12px;display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%}
+.polCall25 .polStanding21{font-size:14px;border:none;color:#a1e2d5;padding:3px 0}
+.polDirectory25 .polContact21 button{position:static;line-height:1.23;min-height:38px;padding:6px 12px}
+.polDirectory25 .polContact21 button::after{content:"";position:absolute;inset:0}
+.polDirectory25 .polContact21:hover{border-color:var(--envoy)}
+.polwrap .polLoc25,.polScreen25 small,.polFirst25 small,.polQuiet25 small{
+ color:var(--envoy,#a7e3de);text-transform:uppercase;font-size:11px;font-family:var(--font);letter-spacing:.12em;font-weight:650;margin:0 0 6px
+}
+.polStory25,.polVoice25 blockquote,.polContact21 blockquote,.polFirst25 blockquote{
+ color:#f7edd9;font:normal clamp(18px,1.8vw,23px)/1.36 Georgia,serif;margin:8px 0 4px;text-wrap:pretty
+}
+.polQuiet25{
+ padding:clamp(24px,4vw,48px);border:1px solid #425e6c;border-radius:6px;background:
+ linear-gradient(95deg,rgba(5,13,25,.96),rgba(8,24,36,.85) 48%,rgba(6,18,33,.18)),var(--harbour) center/cover
+}
+.polQuiet25 p{max-width:455px;text-wrap:pretty}
+.polQuiet25 h3{color:#fff3d3;font:500 clamp(27px,3.2vw,39px)/1.18 var(--head)}
+.polQuiet25 .polStory25{margin:15px 0}
+.polQuiet25 button{margin-top:12px}
+.polFirst25{display:grid;grid-template-columns:minmax(120px,24%) minmax(0,1fr);gap:clamp(12px,2vw,22px);align-items:center;overflow:hidden;
+ background:linear-gradient(112deg,#1a3c49 0%,#102332 50%,#0c1b2b);padding:12px;border:1px solid #436573;border-radius:5px;color:#d1dedf;line-height:1.4;margin:8px 0}
+.polFirst25 .race-portrait,.polScreen25 .race-portrait{width:100%!important;height:auto!important;aspect-ratio:1;border-radius:3px;box-shadow:none;border:none}
+.polFirst25 h3{font-size:clamp(18px,2vw,25px);color:#fff5de;margin:0 0 5px}
+.polFirst25 p{font-size:14px;margin:0}
+.polFirst25 blockquote{margin:7px 0 11px;font-size:clamp(17px,1.6vw,21px)}
+.polFirst25 button{font-size:14px}
+.polTop25{gap:6px;margin:0 0 12px}
+.polTop25 .credits{margin-left:auto;font-weight:600;font-variant-numeric:tabular-nums}
+.polTheatre25{display:grid;grid-template-columns:minmax(220px,32%) minmax(0,1fr);gap:clamp(16px,2.3vw,27px);align-items:start}
+.polFace25{border-radius:5px;overflow:hidden;background:linear-gradient(145deg,#193449,#0a1825);border:1px solid #374f61}
+.polScreen25{isolation:isolate;position:relative}
+.polScreen25 .race-portrait{display:flex;border-radius:0}
+.polScreen25>div{position:absolute;inset:auto 0 0;padding:58px 15px 14px;background:linear-gradient(0deg,#071421 0%,#071421bd 39%,#07142100 100%);text-shadow:0 1px 4px #000}
+.polScreen25 h3{font:600 clamp(23px,2.3vw,31px)/1.12 var(--head);color:#fff3db;text-wrap:balance;margin:0;overflow-wrap:anywhere}
+.polScreen25 small{color:#cce7e9;line-height:1.4;letter-spacing:.08em}
+.polFaceMeta25{padding:13px 15px 15px;font-size:14px;line-height:1.45;overflow-wrap:anywhere}
+.polFaceMeta25>.polrel{font:600 14px/1.3 var(--font);margin:10px 0 14px;color:#b0e2da}
+.polFaceMeta25>.polrel .polmeter{height:4px;margin-top:8px;box-shadow:none;background:linear-gradient(90deg,#d58274,#cfba86,#62bfba)}
+.polFaceMeta25>.polrel .polmeter i{width:3px;height:10px}
+#polDesk25{min-width:0}
+#polDesk25 .polbrief{padding:0}
+.polVoice25 p{color:#b4c8cd;font-size:14px;margin:2px 0 7px}
+.polVoice25 blockquote{margin:0 0 17px}
+.polTabs25{display:flex;align-items:stretch;gap:1px;flex-wrap:wrap;padding:0;margin:0 0 9px;border-bottom:1px solid #385565}
+.polTabs25 button,.polTabs25 button[aria-pressed=true]{flex:1 1 auto;background:transparent;border:0;border-radius:0;border-bottom:2px solid transparent;box-shadow:none;color:#bcd2d8;
+ font-size:14px;text-shadow:none;min-height:40px;line-height:1.2;padding:7px 10px}
+.polTabs25 button[aria-pressed=true]{border-bottom-color:#f2d298;color:#fff1ce;background:linear-gradient(0deg,#f1d3951a,transparent)}
+.polAudience25 .polaction{padding:13px 0;gap:16px;border-color:#2b4451}
+.polAudience25 .polaction .sub{color:#b5cbd2}
+.polAudience25 .polaction button{padding:7px 10px;min-height:38px;min-width:0}
+.polAudience25 .polaction button.active{background:#14333e;box-shadow:none;border:1px solid #477d7e;color:#b7efe6}
+.polAudience25 .polaction b{font-size:16px}
+.polAudience25 .polaction .polBlock25{color:#e8bb90;margin-top:4px}
+.polAudience25 .polaction+.barrow{margin-top:12px}
+.polAudience25 .polResult21{font-size:14px}
+.polDeal25{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.25fr);align-items:start;gap:16px;padding-top:8px}
+#polList25,.polPicker25>div{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;max-height:min(32dvh,292px);overflow:auto;padding:3px;margin-left:-3px;overscroll-behavior:contain;position:relative}
+#polList25 button,.polPicker25 label{font-size:14px;background:#132838;border:1px solid #344b5d;padding:9px 11px;color:#dae9ed;text-align:left;line-height:1.28}
+#polList25 button[aria-pressed=true],.polPicker25 label:has(input:checked){color:#b9f2e4;border-color:#6ba6a0;background:#1a3c45}
+#polList25 button:hover,.polPicker25 label:hover{background:#244356}
+.polDeal25 #polquote{display:block}
+.polDeal25 #polquote button{margin-top:10px;width:100%;min-height:40px}
+.polSwap25{display:grid;gap:8px;margin-bottom:9px}
+.polSpec25{background:#091826;border:1px solid #2f4659;border-radius:4px;display:grid;grid-template-columns:30% minmax(0,1fr);align-items:center;gap:10px;overflow:hidden;min-height:84px}
+.polSpec25 .polTechArt25{display:block;width:100%;height:auto;aspect-ratio:1}
+.polSpec25>div{min-width:0;overflow-wrap:anywhere;padding:8px 9px 8px 0}
+.polSpec25 small{color:var(--cyan);font-size:13px}
+.polSpec25 b{font-size:16px}
+.polPicker25{min-width:0;flex:1;border:0;padding:0;margin:0}
+.polPicker25 legend{color:#bdcfd3;font-size:14px;font-weight:600;padding:0;margin:0 0 5px}
+.polPicker25 label{display:flex;align-items:center;padding:7px;border-radius:4px;gap:7px;overflow-wrap:anywhere;min-height:36px}
+.polPicker25 input{margin:0;flex:none;accent-color:var(--cyan)}
+.polPicker25>div{max-height:163px}
+.polMove15:has(.polPicker25){display:grid;grid-template-columns:minmax(0,1fr);justify-items:stretch}
+.polMove15:has(.polPicker25)>button{justify-self:start}
+.polwrap .polMove15 .polPicker25 label{display:flex}
+.polwrap .polPorts25{max-height:200px;overflow:auto}
+@media(max-width:950px){
+ .polDirectory25 .polContact21>div{padding:11px}
+ .polDirectory25 .polContact21{grid-template-columns:minmax(110px,34%) minmax(0,1fr)}
+ .polDirectory25 .polContact21 button{padding:5px 8px}
+ .polScreen25>div{padding-inline:11px}
+ .polVoice25 blockquote{margin-bottom:10px}
+ .polTabs25 button,.polTabs25 button[aria-pressed=true]{padding-inline:7px;font-size:13px}
+ .polFaceMeta25{padding:9px 11px 11px}
+}
+@media(max-width:775px){
+ .polDirectory25 .polContacts21{grid-template-columns:minmax(0,1fr);gap:9px}
+ .polDirectory25 .polContact21,.polDirectory25 .polContact21:only-child{grid-template-columns:minmax(105px,30%) minmax(0,1fr)}
+ .polDirectory25 .polContact21>.race-portrait{max-width:204px}
+ .polDirectory25 .polContact21>div{padding-inline:14px}
+ .polTheatre25{grid-template-columns:minmax(0,1fr);gap:12px}
+ .polFace25{display:grid;grid-template-columns:minmax(112px,29%) minmax(0,1fr);align-items:center}
+ .polFace25 .polScreen25{display:contents}
+ .polFace25 .polScreen25 .race-portrait{grid-area:1/1/3/2}
+ .polFace25 .polScreen25>div{position:static;padding:10px 12px 2px;background:none;align-self:end}
+ .polFace25 .polScreen25 h3{font-size:21px}
+ .polFace25 .polScreen25 small{font-size:10px;letter-spacing:.07em;margin-bottom:3px}
+ .polFace25 .polFaceMeta25{align-self:start;padding:1px 12px 9px;font-size:13px}
+ .polFace25 .polFaceMeta25>.polrel{margin:6px 0 8px;font-size:13px}
+ .polFace25 .polFaceMeta25>.polrel .polmeter{margin-top:5px}
+ .polFirst25{grid-template-columns:minmax(98px,28%) minmax(0,1fr)}
+ .polTop25,.polTabs25{gap:4px}
+ .polTop25 button,.polTabs25 button,.polTabs25 button[aria-pressed=true]{font-size:13px;padding:6px 8px;min-height:36px}
+}
+@media(max-width:515px){
+ .polDirectory25 .polContact21,.polDirectory25 .polContact21:only-child{grid-template-columns:minmax(90px,36%) minmax(0,1fr)}
+ .polDirectory25 .polContact21>div{padding:10px}
+ .polDirectory25 .polContact21 blockquote{display:none}
+ .polDirectory25 .polContact21 .polLoc25{font-size:10px;margin-bottom:3px}
+ .polDirectory25 .polContact21 .polName25{font-size:14px}
+ .polDirectory25 .polContact21 button{font-size:13px}
+ .polDirectory25 .polContact21 .polCall25{margin-top:7px}
+ .polDirectory25 .polQuiet25{padding:18px;background-image:linear-gradient(95deg,#051222ee,#0c1e30ab),var(--harbour)}
+ .polFirst25{grid-template-columns:80px minmax(0,1fr);gap:9px;padding:10px}
+ .polFirst25>div{display:contents}
+ .polFirst25 .race-portrait{grid-area:1/1/3/2}
+ .polFirst25 small{align-self:end;margin:0}
+ .polFirst25 h3{align-self:start}
+ .polFirst25 p,.polFirst25 blockquote,.polFirst25 button{grid-column:1/-1;margin:0}
+ .polAudience25 .polaction{display:block;padding:10px 0}
+ .polAudience25 .polaction button{max-width:none;width:100%;margin-top:7px}
+ .polDeal25{grid-template-columns:minmax(0,1fr);gap:9px}
+ #polList25{max-height:130px}
+ .polSpec25{min-height:72px;grid-template-columns:72px minmax(0,1fr)}
+ .polDeal25 #polquote button{margin-top:5px}
+ .polTabs25 button,.polTabs25 button[aria-pressed=true]{font-size:13px;padding:6px}
+ .polFace25{grid-template-columns:33% minmax(0,1fr)}
+ .polFace25 .polScreen25 h3{font-size:19px}
+ .polFace25 .polScreen25>div,.polFace25 .polFaceMeta25{padding-inline:9px}
+ .polFace25 .polFaceMeta25 small{font-size:12px}
+ .polTop25 .credits{font-size:13px}
+ .polTop25 button{padding:6px;font-size:12px}
+ .polVoice25 p{font-size:13px}
+}
+.polFirst25 button.gold,.polwrap button.gold{text-shadow:none}
+@media(min-width:951px) and (max-height:860px){
+ .polDirectory25 .polCrowded25 .polContact21{grid-template-columns:minmax(129px,calc(30dvh - 77px)) minmax(0,1fr)}
+ .polDirectory25 .polCrowded25 .polContact21>div{padding:10px 15px}
+ .polDirectory25 .polCrowded25 .polContact21 strong{font-size:23px}
+ .polDirectory25 .polCrowded25 .polContact21 .polLoc25{margin-bottom:2px}
+ .polDirectory25 .polCrowded25 .polCall25{margin-top:7px}
+}
+@media(min-width:362px) and (max-width:480px){
+ .polTabs25{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+ .polTabs25 button{grid-column:span 2}
+ .polTabs25 button:nth-child(4),.polTabs25 button:nth-child(5),.polTabs25 button:first-child:nth-last-child(2),.polTabs25 button:first-child:nth-last-child(2)+button{grid-column:span 3}
+}
+.polwrap .polcouncil{min-width:0;overflow-wrap:anywhere;background:linear-gradient(110deg,#142936,#0b1827);border-radius:5px;box-shadow:none}
+.polQuorum25{display:flex;gap:14px;align-items:center;padding:7px 0 13px;border-bottom:1px solid #385263;margin-bottom:12px}
+.polQuorum25 b{font:600 26px/1.15 var(--head);color:#fae7bc}
+.polQuorum25 small{color:#c6dadd}
+.polQuorum25 progress{flex:1 1 40%;accent-color:#99d7ca;min-width:0}
+.polcouncil .poldelegate{grid-template-columns:56px minmax(0,1.3fr) minmax(94px,1fr) minmax(52px,.55fr) minmax(0,1fr)}
+.polcouncil .polUnknown25{font-size:14px;color:#b7c9d0;padding-top:4px}
+.polCandidate25{display:flex;flex-wrap:wrap;flex:1 1 235px;border:1px solid #365465;border-radius:4px;align-items:center;gap:10px;padding:5px;background:#0d1b29}
+.polCandidate25 button{flex:1;min-width:0}
+.polcouncil .polBallot21{gap:10px}
+@media(max-width:770px){
+ .polwrap .polcouncil{padding:8px 10px 10px}
+ .polcouncil .poldelegate{grid-template-columns:42px minmax(0,1fr) minmax(67px,.5fr) 38px;gap:3px 6px}
+ .polcouncil .poldelegate>:first-child{display:inline-block!important;grid-area:1/1/3/2;width:42px!important;height:42px!important}
+ .polcouncil .poldelegate>strong,.polcouncil .poldelegate>.credits,.polcouncil .poldelegate>.sub{grid-row:1/3}
+ .polcouncil .poldelegate:has(.aqua:not(:empty))>strong{grid-row:1;grid-column:2}
+ .polcouncil .poldelegate>.aqua{grid-column:2;grid-row:2;font-size:12px}
+ .polcouncil .poldelegate>.aqua:empty,.polcouncil .polheads>:last-child{display:none}
+ .polcouncil .poldelegate.polheads>:first-child{height:0!important}
+ .polcouncil .poldelegate.polheads{font-size:10px;letter-spacing:.015em;row-gap:0}
+ .polCandidate25 .race-portrait{width:50px!important;height:50px!important}
+ .polQuorum25{display:grid;grid-template-columns:minmax(0,1fr);gap:5px}
+ .polQuorum25 progress{width:100%}
+}
+@media(max-width:370px){
+ .polcouncil .poldelegate{grid-template-columns:35px minmax(0,1fr) 63px 32px;column-gap:4px}
+ .polcouncil .poldelegate>:first-child{width:35px!important;height:35px!important}
+ .polcouncil .poldelegate.polheads{font-size:9px}
+ .polcouncil .poldelegate>.sub{font-size:12px}
+}

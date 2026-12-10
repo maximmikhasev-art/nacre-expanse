@@ -1,0 +1,26 @@
+.ferryScene13{display:grid;grid-template-columns:minmax(140px,27%) 1fr;align-items:center;gap:18px;background:linear-gradient(95deg,#0d142753,#071321ec 36%,#0d1b32fa),var(--nebula) center/cover;border:1px solid #51677e;padding:16px 18px;isolation:isolate}
+.ferryScene13 h3{margin:0;color:var(--gold);font-size:1.29rem}
+.ferryScene13 p{margin:.46rem 0}
+.ferryScene13 q{color:#a8edf3;quotes:none;font:italic 1.08rem/1.32 Georgia,serif}
+.ferryArt13{position:relative;min-height:145px;align-self:stretch;display:grid;place-items:center}
+.ferryArt13 .globe10{position:absolute;right:7%;top:calc(50% - 64px);opacity:.9}
+.ferryArt13 svg{position:absolute;width:100%;max-width:230px;top:calc(50% - 24px);filter:drop-shadow(3px 6px 5px #000d)}
+.ferryChoices13{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+.ferryChoices13 section>div{margin-top:9px;line-height:1.4}
+.ferryChoices13 small{display:block;color:#ffb58a;margin-top:6px}
+.ferryCourse13,.ferryNav13{margin-top:14px}
+.ferryCourse13 .aqua{margin-left:12px}
+.ferryCourse13 .barrow{margin-top:10px}
+.ferryNav13 button:last-child{margin-left:auto}
+button.ferryLink13{white-space:normal}
+@media(max-width:620px){
+ .ferryScene13{display:block;padding:12px;background:linear-gradient(#09102055,#0b1423ec 40%),var(--nebula) center/cover}
+ .ferryArt13{min-height:84px;width:146px;margin:0 auto 10px}
+ .ferryArt13 .globe10{width:78px!important;height:78px!important;top:0}
+ .ferryArt13 svg{top:17px}
+ .ferryChoices13{grid-template-columns:1fr;gap:8px}
+ .ferryNav13 button:last-child{margin-left:0}
+ .ferryCourse13 .aqua{display:block;margin:3px 0}
+}
+.ferryArt13.wreck13 svg{transform:rotate(18deg);filter:sepia(.5) brightness(.82) drop-shadow(3px 5px 4px #000d);clip-path:polygon(0 0,48% 0,41% 45%,50% 58%,46% 100%,49% 100%,54% 58%,45% 44%,53% 0,100% 0,100% 100%,0 100%)}
+.ferryArt13.moon13 svg{top:calc(50% - 40px)}

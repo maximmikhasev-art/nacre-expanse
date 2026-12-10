@@ -1,0 +1,22 @@
+#cloudPanel28{max-width:720px;margin:auto}
+#cloudPanel28 p{margin:8px 0 14px;line-height:1.45}
+#cloudPanel28 button{min-height:44px}
+#cloudPanel28 input{box-sizing:border-box;width:100%;min-width:0;min-height:44px;padding:8px 12px;color:var(--ink);background:#0a1721;border:1px solid #476471;border-radius:5px;font-size:16px}
+#cloudPanel28 label{font-weight:650;color:var(--ink)}
+.cloudCurrent28,.cloudRow28 small{display:block;color:var(--muted)}
+.cloudStatus28{min-height:1.35em;color:var(--cyan)}
+.cloudStatus28:empty{display:none}
+.cloudError28{color:#ffd4a7}
+.cloudSlots28{display:grid;gap:6px;margin-bottom:14px}
+.cloudRow28{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#10232c;border:1px solid #314f5b;border-radius:6px;padding:8px 11px}
+.cloudRow28 strong{display:block;margin:1px 0;font-weight:600;color:var(--ink)}
+.cloudRow28 small{font-size:12px}
+.cloudRow28 .barrow{margin:0;gap:6px}
+.cloudConnect28,.cloudKey28{margin:16px 0;display:grid;gap:7px}
+.cloudConnect28{grid-template-columns:minmax(0,1fr) auto;align-items:center}
+.cloudConnect28 label{grid-column:1/-1}
+.cloudKey28 input{font-family:ui-monospace,monospace}
+#cloudPanel28 .cloudKey28 p{margin:0;font-size:14px;color:var(--muted)}
+.cloudActions28{margin-top:15px}
+.cloudActions28 button:last-child{margin-left:auto}
+@media(max-width:480px){.cloudRow28{display:grid}.cloudRow28 .barrow{display:grid;grid-template-columns:1fr 1fr}.cloudActions28 button{flex:1}.cloudActions28 button:last-child{margin-left:0}}

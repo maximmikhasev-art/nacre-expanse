@@ -1,0 +1,12 @@
+.obsMark17{position:absolute;pointer-events:none;z-index:4;transform:translate(-50%,-50%);width:40px;height:40px;border:1px dashed #7ce8ed;border-radius:50%;box-shadow:0 0 10px #78ddef46}
+.obsMark17.ready17{border-color:#f2cd82;box-shadow:0 0 11px #ffc8697a}
+.obs17{font-size:15px;line-height:1.42;overflow-wrap:anywhere}.obs17 p{margin:6px 0}.obs17 small,.obsCoda17 small{display:block;font-size:13px;color:#afc8d9}
+.obsHero17{display:grid;grid-template-columns:minmax(166px,36%) 1fr;gap:20px;align-items:center;background:linear-gradient(112deg,#07101d,#142c42);border-top:1px solid #55728c;padding:15px;margin-bottom:12px}
+.obsHero17 figure{margin:0}.obsHero17 svg{display:block;width:100%;background:radial-gradient(ellipse at 33% 64%,#2b4977ab,#0f1829 74%),var(--nebula) center/cover;border:1px solid #53647a}
+.obsHero17 figcaption{font-size:12px;color:#96dfed;margin-top:5px}.obsHero17 blockquote{margin:10px 0 0;color:#ffdfa4;font:italic 19px/1.34 Georgia,serif}
+.obsChoices17{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:7px;margin:10px 0}
+.obsChoices17 article,.obsFlight17,.obsCoda17{padding:11px;border:1px solid #354e68;background:#09192c}.obsChoices17 p{margin-bottom:0}.obs17 button{white-space:normal;overflow-wrap:anywhere;max-width:100%}
+.obs17 article small{color:#ffc995;margin-top:4px}.obsLine17,.obsListen17{display:flex;align-items:center;flex-wrap:wrap;gap:6px 13px}.obs17 b{color:#efd395}.obsLine17 b{margin-right:auto}
+.obsListen17{background:#172f47;color:#a4e4ef;padding:8px 13px;justify-content:space-between}.obs17 details{margin:10px 0}.obs17 summary{cursor:pointer;color:#8fe7ef}.obs17 details>div{padding:9px 8px;border-bottom:1px solid #2d435b}
+.obsCoda17{border-left:2px solid #d8b66e}.obsCoda17 p{font:italic 18px/1.35 Georgia,serif;color:#efd398;margin:5px 0}
+@media(max-width:560px){.obsHero17{grid-template-columns:1fr;padding:10px;gap:6px}.obsHero17 figure{width:min(200px,90%);margin:auto}.obsHero17 blockquote{font-size:17px}.obsChoices17{grid-template-columns:1fr}.obs17{font-size:14px}}

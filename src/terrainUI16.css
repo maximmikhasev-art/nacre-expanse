@@ -1,0 +1,18 @@
+.terrain16{position:absolute;inset:0;overflow:hidden;pointer-events:none;isolation:isolate}
+.terrain16 span{position:absolute;transform:translate(-50%,-50%);box-sizing:border-box;border-radius:50%}
+.terrain16 i,.terrain16 b,.terrain16 em{display:block;position:absolute;border-radius:50%}
+.terrain16 .cloud16{border:1px dashed #b8a2e67a;background:radial-gradient(ellipse at 42% 45%,#ab62df40,#9664f43b 51%,#cd77ed2c 69%,#c98dff1a 74%,transparent 75%);box-shadow:inset 0 0 1.1rem #9e6cd647,0 0 1.4rem #a76afa1f}
+.cloud16 i,.cloud16 b,.cloud16 em{transform:rotate(var(--angle));filter:blur(3px)}
+.cloud16 i{inset:18% 1% 32% 2%;background:radial-gradient(ellipse,#ac70ee45 2%,#5642b53a 50%,transparent 72%)}
+.cloud16 b{inset:42% 2% 16% 9%;box-shadow:inset 0 -4px 9px #c787ea55;border-bottom:2px solid #b275dd71}
+.cloud16 em{inset:32% 21% 31% 15%;border-top:5px solid #efb3f660;box-shadow:0 -4px 12px #cd8bfd56}
+.terrain16 .void16{border:1px dashed #efba806b;background:radial-gradient(ellipse at center,#02040bf0 9%,#321d2b59 35%,#c0754222 52%,#ce6a2010 65%,transparent 71%)}
+.void16 i{inset:35%;background:radial-gradient(ellipse,#000 47%,#060511 59%,#fff3b7 64%,#d06c42 68%,#200609 71%);box-shadow:0 0 4px #ffdda5,0 0 12px #f98554a6}
+.void16 b,.void16 em{transform:rotate(var(--angle));inset:42% 18%;border:1px solid #ffbb86;box-shadow:0 1px 6px #ff8b60c2}
+.void16 em{inset:39% 13%;border-color:#e5966875;box-shadow:0 -2px 6px #ffce6a77;z-index:-1}
+.compare16 .sheet13 h3{overflow-wrap:anywhere}.atlasMap16 .pin13.possible13:not(:hover){border-color:transparent}
+.atlasMap16 .pin13:not(:hover) i{opacity:.9;width:8px;height:8px}
+.compare16 .sheet13 p.sub{margin:8px 0}.key16{display:flex;gap:5px 20px;justify-content:space-between;flex-wrap:wrap;font-size:13px;margin:10px 0;color:#d1acf6}
+.key16 span+span{color:#f8c08a}.course16{border-left:3px solid #e5aa76;padding:8px 12px;background:#0e1c2e;margin:6px 0}
+.course16:first-of-type{border-color:#97e6ee}.course16 div{display:flex;justify-content:space-between;gap:6px}
+.course16 small{display:block;line-height:1.4;margin-top:4px;color:#b0cce4}.chosen16{background:#1b3b4c;box-shadow:inset 0 0 0 1px #5b9aa3}

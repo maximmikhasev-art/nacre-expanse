@@ -1,0 +1,12 @@
+.siteReport15,.survivorTerms15{display:flex;align-items:center;gap:8px 18px;margin:6px 0 9px;padding:9px 12px;background:#091827c2;border-left:2px solid #6996a9;flex-wrap:wrap;color:#c2d9e9;font-size:.93rem}
+.siteReport15 span{flex:1 1 245px}
+.siteReport15 button{font-size:14px;padding:6px 10px}
+.rescue15{display:flex;align-items:center;gap:18px;padding:16px 18px;background:linear-gradient(110deg,#141c319a,#0a1429ef 40%,#090f1aff),var(--nebula) center/cover;border:1px solid #49657c}
+.rescue15 .race-portrait,.rescue15 .globe10{flex:none}
+.rescue15 h3{margin:5px 0;color:var(--gold);font:600 1.45rem/1.15 Georgia,serif}
+.rescue15 p{margin:.48em 0}
+.survivorTerms15{justify-content:space-between;padding:12px}
+.survivorTerms15 b{color:var(--gold)}
+.localFarm15{display:block;background:#0c2534;color:#bfdeea;border-left:2px solid #57cdb3;font-size:14px;padding:7px 10px;margin:6px 0}
+.localFarm15 b{color:#98e7d8;margin-right:10px}.localFarm15 small{display:block;margin-top:3px}
+@media(max-width:520px){.rescue15{align-items:flex-start;padding:11px;gap:11px}.rescue15 .race-portrait,.rescue15 .globe10{width:58px!important;height:58px!important}.rescue15 h3{font-size:1.18rem}.rescue15 p{font-size:.94rem}}

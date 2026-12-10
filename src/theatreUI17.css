@@ -1,0 +1,18 @@
+.theatre17 .grid12{grid-template-columns:repeat(13,minmax(0,1fr));grid-template-rows:repeat(8,minmax(0,1fr));aspect-ratio:13/8}
+.theatre17 .tile12.rock17{background:#3d2b282d;border-color:#a1886945}
+.theatre17 .tile12.jump17{background:#25465596;font-size:12px;color:#b0f9f9}
+.theatre17 .tile12.jump17:hover{background:#228699}
+.theatre17 .fleets12{max-height:min(48vh,470px);overflow-y:auto;scrollbar-width:thin}
+.theatre17 .crew12.crew12{padding:5px;margin-bottom:4px;font-size:12px;gap:2px}
+.theatre17 .crew12 small{font-size:11px}
+.theatre17 .tile12 em{font-size:9px}
+.theatre17 .tile12 .dir16{font-size:11px;line-height:1}
+.theatre17 .tile12 b{font-size:10px}
+.fieldHelp17,.arrayNotes17{font-size:13px;line-height:1.4;margin:7px 0 0;color:#b8d1e3}
+.fieldHelp17 summary,.arrayNotes17 summary{color:#8bdaf4;cursor:pointer}
+.fieldHelp17 p,.arrayNotes17 p{margin:5px 0}
+.tactics17 .barrow button{padding:4px 9px}
+@media(max-width:860px){.theatre17 .fleets12{max-height:135px}.theatre17 .crew12.crew12{font-size:11px;margin-bottom:0}.theatre17 .tile12 em{display:none}.theatre17 .tile12 b{font-size:9px}}
+@media(max-width:600px){.theatre17 .grid12{min-width:455px;width:100%}.battle12.theatre17{overflow-x:auto;display:flex;flex-direction:column;align-items:stretch}.theatre17 .fleets12{max-width:calc(100vw - 46px);position:sticky;left:0}.theatre17 .tile12 .dir16{font-size:9px}.tactics17 .barrow button{font-size:12px}}
+.landing17 .barrow{display:grid;grid-template-columns:1fr 1fr auto;align-items:center;padding:8px 0;border-bottom:1px solid #34536a}
+.landing17 .barrow button{min-width:113px}

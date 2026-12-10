@@ -1,0 +1,46 @@
+.console15{display:grid;grid-template-columns:218px minmax(0,1fr);gap:18px;align-items:start}
+.console15 aside{display:grid;gap:12px;min-width:0}
+.console15 nav{display:grid;gap:4px}
+.console15 nav button{text-align:left;font-size:15px;padding:8px 12px}
+.console15 nav button.active{border-left:3px solid var(--cyan);padding-left:10px}
+.budget15{background:#0a172ac9;border:1px solid #364961;padding:10px 12px}
+.budget15 h4,.budget15 div,.chartHead15{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.budget15 h4{margin-bottom:5px}
+.budget15 div{font-size:13px;line-height:1.48}
+.budget15 div:last-of-type{border-top:1px solid var(--line);margin-top:5px;padding-top:4px;font-size:15px;font-weight:bold}
+.budget15 button{margin-top:8px;width:100%;font-size:14px;padding:5px}
+.infoBody15{min-width:0;overflow-wrap:anywhere}
+.infoBody15 .barrow,.infoFoot15{margin-top:12px}
+.infoFoot15{padding-top:10px;border-top:1px solid #425572}
+.infoFoot15 button:nth-child(2){margin-left:auto}
+.tablist15{display:flex;flex-wrap:wrap;gap:4px;margin:12px 0}
+.console15 .tablist15 button{padding:7px 9px;flex:1 1 auto;font-size:14px}
+.chartHead15{flex-wrap:wrap;margin-bottom:8px}
+.chartHead15 h3{margin:0}
+.chartHead15 output,.chartHead15 span{color:var(--cyan);font-size:14px}
+.plot15{display:block;width:100%;height:auto;background:linear-gradient(160deg,#071729d4,#050d18f5),var(--nebula) center/cover;border:1px solid #415974;cursor:crosshair}
+.plot15 g path{stroke:#4e6682;stroke-width:1;opacity:.56}
+.plot15 text{font:15px var(--font);fill:#b9d3e6}
+#infoTime15{display:block;width:100%;accent-color:var(--cyan);padding:0;margin:8px 0 9px;min-height:20px}
+.legend15{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(165px,100%),1fr));gap:5px 8px}
+.legend15 span{display:flex;align-items:center;gap:6px;background:#0e1a2a;border:1px solid #263950;padding:6px 9px;font-size:14px;color:var(--key15)}
+.legend15 span i{display:block;width:8px;height:8px;background:var(--key15);flex:none}
+.legend15 b{margin-left:auto;color:var(--ink);font-size:13px;white-space:nowrap}
+.techPage15{display:grid;grid-template-columns:minmax(154px,.9fr) minmax(0,1.15fr);gap:12px;align-items:start}
+.techList15{max-height:clamp(145px,40vh,360px);padding:2px;overflow:auto;display:grid;gap:3px;background:#06101d;border:1px solid var(--line)}
+.techList15 button{border:1px solid transparent;background:#15253b;box-shadow:none;text-align:left;border-radius:0;font-size:14px;font-weight:500;line-height:1.18}
+.techList15 button.selected15{background:#1d4150;color:#c1fdff;border-color:#438295}
+.techPage15 h3{margin-top:6px}
+.techPage15 p{font-size:15px}
+.raceProfile15,.summary15 section{display:flex;gap:14px;align-items:center;padding:10px 12px;margin:8px 0;background:#0b182cbd;border:1px solid #334460}
+.raceProfile15{border-left:3px solid var(--key15)}
+.raceProfile15 .race-portrait{flex:none}
+.raceProfile15>div,.summary15 section>div:first-child{flex:1;min-width:0}
+.raceProfile15 h3{margin:0 0 4px;color:var(--key15)}
+.raceProfile15 h3 small{display:inline-block;margin-left:5px}
+.raceProfile15 p,.summary15 section p{margin:3px 0;font-size:15px}
+.summary15 section strong{color:var(--gold)}
+.summary15 section>div:last-child:empty{display:none}
+@media(max-width:950px){.console15{grid-template-columns:183px minmax(0,1fr);gap:12px}.console15 nav button{font-size:14px}.console15 .budget15{padding:9px}.console15 .tablist15 button{font-size:13px;padding:5px 7px}}
+@media(max-width:735px){.console15{display:flex;flex-direction:column;gap:10px}.console15 aside{display:contents}.console15 nav{width:100%;display:flex;flex-wrap:wrap;gap:4px}.console15 nav button,.console15 nav button.active{padding:6px;flex:1;text-align:center;font-size:13px}.console15 .budget15{order:3;width:100%}.infoBody15{width:100%}.infoFoot15 button:nth-child(2){margin:0}.budget15 div{font-size:14px}.plot15 text{font-size:18px}}
+@media(max-width:540px){.infoBody15 .techPage15{grid-template-columns:1fr}.techList15{max-height:155px}.chartHead15 h3{font-size:18px}.raceProfile15,.summary15 section{flex-wrap:wrap;gap:8px;padding:9px}.raceProfile15>div,.summary15 section>div:first-child{flex:1 1 175px}.raceProfile15 .race-portrait{width:48px!important;height:48px!important}.raceProfile15 h3 small{display:block;margin:3px 0}.raceProfile15>button,.summary15 section>div:last-child{margin-left:auto}.infoFoot15 button{padding:7px 9px;font-size:14px}.legend15{grid-template-columns:1fr 1fr}.legend15 span{padding:6px;flex-wrap:wrap}.plot15 text{font-size:20px}}

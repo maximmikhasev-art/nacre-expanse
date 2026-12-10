@@ -1,0 +1,13 @@
+.flags15{display:flex;flex-wrap:wrap;gap:3px}.flags15 .flag15{display:grid;place-content:center;padding:4px;min-height:28px;width:29px;background:#101d2f;border:1px solid #516885}
+.flag15 i{display:block;width:17px;height:16px;clip-path:polygon(0 0,100% 0,74% 42%,100% 80%,10% 80%,10% 100%,0 100%);background:var(--flag)}
+.flag15[aria-pressed=true]{outline:2px solid var(--flag);outline-offset:0}
+#ruler15{max-width:100%;color:var(--gold);padding:7px 9px;background:#0b182a;border:1px solid #506780;font:inherit}
+.gnnLead15{display:flex;gap:17px;align-items:center;background:linear-gradient(90deg,#11152c88,#0a1024ee 30%,#07142deb),var(--nebula) center/cover;padding:17px;border:1px solid #8b7291}
+.gnnLead15 .race-portrait,.gnnLead15 img{flex:none}.gnnLead15 h3{font:normal 1.45rem Georgia;color:#ffdc94;margin:7px 0}.gnnLead15 p{margin:6px 0}.gnnLead15 small,.gnnFlags15{letter-spacing:1px;color:#aad6ee;font-size:.8rem}.gnnFlags15{margin:14px 0}
+.gnnLead15.restore15,.gnnDispatch15{margin-top:10px;background:#0a192c;border:1px solid #476178}.gnnDispatch15{padding:12px}.gnnDispatch15 small{display:block;color:#a7cee5}
+.riftMarker15{position:absolute;top:calc(100% + 11px);font-size:12px;color:#ffb894;border-radius:2px;background:#2b1427db;white-space:nowrap;padding:1px 4px}
+#sky .sun10.home .name10{color:var(--flag15,#8deaff)}#sky .orbiter10{color:var(--flag15,#8deaff)}.faction10{border-left:3px solid var(--flag15,#8deaff)}
+@media(max-width:580px){.gnnLead15{display:block;padding:11px}.gnnLead15 .race-portrait,.gnnLead15 img{float:right;width:57px!important;height:57px!important;margin:0 0 6px 9px}.gnnLead15 h3{font-size:1.25rem}}
+@media(max-width:1010px){#mapTools button,#mapDate button{padding:5px 6px;font-size:12px}}
+@media(max-width:790px){#mapTools button:last-child{display:none}#mapDate{top:auto;bottom:8px}#orderBar:has(.target10){bottom:49px}}
+@media(max-width:400px){#mapTools button{padding:5px 6px;font-size:11px}}

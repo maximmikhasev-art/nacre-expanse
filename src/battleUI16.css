@@ -1,0 +1,38 @@
+.systems16{border:1px solid #385f7c;background:linear-gradient(135deg,#102b43,#091725);padding:10px 14px;color:#d2dfeb;margin:5px 0 8px;border-radius:4px;font-variant-numeric:tabular-nums}
+.systemsHead16,.arcs16{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;align-items:center}.systemsHead16 b{color:#ffe09b;font-family:Georgia,serif;font-size:18px}.arcs16{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:5px 0 9px}.arcs16 span{display:grid;grid-template-columns:1fr auto;align-items:end;gap:3px}.arcs16 small,.systems16 small{color:#abc6d8}.arcs16 i{display:block;height:4px;grid-column:1/-1;background:linear-gradient(90deg,#61cfef var(--value),#34485b var(--value))}.systems16 .barrow{margin:5px 0 0}.systems16 button{font-size:13px;min-height:30px}.systems16 .active:disabled{opacity:.95}
+.battle12 .tile12 .dir16{position:absolute;top:0;right:3px;color:#ffda86;font-weight:800;font-size:14px}.battle12 .tile12.crippled16{outline:1px dashed #ecbf73;outline-offset:-4px}.tile12 .planet16{display:flex;justify-content:center;max-height:82%;overflow:hidden}
+@media(max-width:670px){.arcs16{grid-template-columns:repeat(2,1fr);gap:4px 12px}.systems16{padding:8px}.systemsHead16{gap:4px 9px}#mapTools{max-width:calc(100% - 14px)}.mt10{flex-wrap:wrap}.mt10 button{font-size:11px;padding:4px 7px}}
+.grid12{position:relative;isolation:isolate}
+.grid12 .tile12 .piece16{position:absolute;inset:0;display:flex;justify-content:center;align-items:center;transform:rotate(var(--yaw));pointer-events:none}
+.grid12 .tile12 .piece16 .dkShip{transform:none;width:79%;max-height:68%}
+.grid12 .tile12 .piece16>svg:not(.dkShip){transform:scaleX(-1);width:65%}
+.grid12 .tile12 svg.shieldRing16{pointer-events:none;position:absolute;inset:0;width:100%;height:100%;max-height:100%;fill:none;stroke-width:3px}
+/* Highlighted controls and integrity labels sit above the dark flight deck. */
+.spaceBoard23{
+ background-image:radial-gradient(ellipse at 19% 85%,#243b54aa,transparent 57%),
+ linear-gradient(151deg,#0509116e,#030811e0),var(--nebula);
+ border-color:#66869b;
+ box-shadow:inset 0 0 29px #000d,0 5px 18px #0006;
+}
+.spaceBoard23 .tile12.tile12{border-top-color:#9ed9ff16;border-bottom-color:#08111d80}
+.spaceBoard23 .tile12.move12{border-color:#6ae2ff7b;background:#1674ae39}
+.spaceBoard23 .tile12.foe12{border-color:#ffb984a6;background:#a24c304c}
+.spaceBoard23 .tile12 .spaceShip23{
+ display:flex;align-items:center;justify-content:center;
+ position:absolute;inset:0;pointer-events:none;
+ filter:drop-shadow(0 1px 2px #010912);
+}
+.spaceBoard23 .tile12 .piece16>.dkShip{max-height:74%;max-width:90%}
+.spaceBoard23 .tile12.spaceCurrent23{overflow:visible;z-index:2}
+.spaceBoard23 .tile12 :is(b,em,.dir16){z-index:1}
+.spaceCgi23{position:absolute;inset:0;z-index:3;width:100%;height:100%;pointer-events:none;clip-path:inset(0)}
+.relayModel23{width:77%;height:61%;position:relative;display:grid;place-items:center;filter:drop-shadow(0 0 4px #c18cff75)}
+.relayModel23 i{width:85%;height:79%;display:block;background:linear-gradient(155deg,#e9d3e8,#665274 36%,#241b38 69%,#9666a9);clip-path:polygon(0 25%,34% 18%,50% 0,66% 18%,100% 25%,85% 75%,65% 78%,50% 100%,34% 78%,15% 75%);box-shadow:inset 0 1px 2px #fff9}
+.relayModel23::after,.relayModel23::before{content:'';position:absolute;z-index:1;background:#ffccf0;box-shadow:0 0 6px #ffd8df}
+.relayCore23::before{width:70%;height:10%;transform:rotate(-14deg);clip-path:polygon(0 25%,100% 0,90% 75%,10% 100%)}
+.relayCore23::after{width:24%;aspect-ratio:1;border:1px solid #ffe3ed;border-radius:50%;background:#aa5ad5;box-shadow:0 0 7px #f56edb}
+.relayAmplifier23{transform:rotate(22deg);width:63%;height:60%;border-bottom:2px solid #8f699b80}
+.relayAmplifier23 i{clip-path:polygon(34% 0,66% 0,100% 56%,68% 63%,85% 100%,15% 100%,31% 63%,0 56%)}
+.relayAmplifier23::after{width:52%;height:10%;border-radius:70%;top:22%}
+.stationOrbit23{position:relative;display:grid;place-items:center;width:75%;height:76%}
+.stationOrbit23 i{position:absolute;width:96%;height:37%;border:1px solid #f4c487;box-shadow:0 0 3px #e8a77b;border-radius:50%;transform:rotate(-25deg)}

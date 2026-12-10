@@ -1,0 +1,28 @@
+/* Group selections share the original fleet register and review styles. */
+.fleetPage21 .orderPlot25{width:100%;aspect-ratio:2.05;overflow:hidden;background:linear-gradient(#08152622,#0615264d),var(--nebula) center/cover}
+.fleetPage21 .orderPlot25 .pin13:not(.possible13):not(.start13) i{opacity:.45;width:5px;height:5px}
+.fleetPage21 .orderPlot25 .pin13.possible13{border-color:#86dcd6a8;background:#0d263863}
+.fleetPage21 .orderPlot25 .pin13[aria-pressed=true]{border:2px solid #f9d180;background:#4f433466;box-shadow:0 0 12px #f7ce8b55;z-index:4}
+.fleetPage21 .orderPlot25 .pin13.start13{outline:1px solid #93eef1;border-radius:2px;transform:translate(-50%,-50%) rotate(45deg);width:16px;height:16px}
+.flightPoint25{position:absolute;transform:translate(-50%,-50%) rotate(45deg);width:10px;height:10px;background:#a4f4eb;box-shadow:0 0 8px #6bdcec;pointer-events:none}
+.fleetPage21 .courseReadout25{display:flex;align-items:center;justify-content:space-between;gap:7px;margin:8px 0;font-size:13px;color:#f2cf91}
+.fleetPage21 .courseReadout25 button{flex:none;font-size:13px}
+.fleetPage21 .courseReadout25 small{color:#b3e1df;font-size:12px}
+.fleetPage21 #fleetDestination21{scroll-margin:60px;outline:none}
+.fleetPage21 .courseStep25 .fleetStepHead21 button{font-size:13px}
+.fleetPage21:has(.courseStep25) .fleetOrderGrid21{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+@media(max-width:830px){
+ .fleetPage21:has(.courseStep25) .fleetOrderGrid21{grid-template-columns:minmax(0,1fr)}
+ .fleetPage21 .courseStep25 .orderPlot25{max-width:560px}
+}
+@media(max-width:480px){
+ .fleetPage21 .courseReadout25 button{padding:6px 8px;font-size:12px}
+ .fleetPage21 .courseStep25 .orderPlot25{aspect-ratio:1.6}
+}
+.fleetPage21 .plot13 .pin13.chartLight25{outline:2px solid #f8ecac;outline-offset:3px;box-shadow:0 0 14px #d9bf78;z-index:4}
+@media(min-width:831px){
+ .fleetPage21 .fleetOrderGrid21:has(.orderIndex25) .courseStep25{grid-column:2;grid-row:1/3}
+ .fleetPage21 .orderIndex25{grid-column:1;grid-row:2}
+ .fleetPage21 .fleetOrderGrid21:has(.orderIndex25){grid-template-rows:min-content auto}
+ .fleetPage21 .orderPlot25{aspect-ratio:1.78}
+}
