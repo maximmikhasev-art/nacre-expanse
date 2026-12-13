@@ -1,0 +1,107 @@
+/* Studio instruments are sized independently of their old atlas cells. */
+#game10 .tvObject, #window10 .tvObject, #tvViewer .tvObject {
+  background: radial-gradient(ellipse at 50% 46%, #295067, #102735 64%, #081520);
+}
+.tvObject.atlasTile25::before {
+  background: var(--tv-small) center / contain no-repeat;
+  width: 100%;
+  height: 100%;
+  transform: translate(-50%,-50%);
+  z-index: 0;
+}
+[data-quality=uhd] .tvObject.atlasTile25::before,
+#tvViewer .tvObject.atlasTile25::before { background-image: var(--tv-full); }
+#window10 .hero25 .tvObject::before { height: 83%; top: 39%; }
+#window10 .hero25::after {
+  background: linear-gradient(to top,#071621 1%,#071621e3 17%,#07162100 45%);
+}
+#window10 .hero25 .tvInspect {
+  position:absolute;
+  top: 12px;
+  right: 12px;
+  color: #c1eee9;
+  border-color: #62909a;
+  background: #07141ee6;
+  font-size: var(--tv-label);
+  min-height: var(--tv-control);
+}
+#window10 .cover25 .tvDisplayButton {
+  position:absolute;
+  top: 5vh;
+  right: 4vw;
+  padding: .72em 1.15em;
+  font-size: var(--tv-text);
+  background: #071824bf;
+  border: 1px solid #7699ae;
+  color: #e2f5f8;
+  border-radius: 5px;
+  z-index: 2;
+}
+.tvPanel {
+  padding: 0;
+  width: min(880px,78vw);
+  max-height: 90vh;
+  border: 1px solid #496979;
+  border-radius: 9px;
+  color: #ebf9ff;
+  background: #0a1a27;
+  box-shadow: 0 14px 64px #0009;
+  font-size: var(--tv-text);
+}
+.tvPanel::backdrop { background: #020912d9; }
+.tvPanel header, .tvPanel section, #tvViewer > p {padding:1.3em 1.6em}
+.tvPanel header {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap: 2em;
+  background:linear-gradient(105deg,#1c3747,#0d2230);
+  border-bottom: 1px solid #315265;
+}
+.tvPanel h2, .tvPanel h3, .tvPanel p { margin:0; font-size:inherit; line-height:1.4; }
+.tvPanel h2 {font-size:1.55em}
+.tvPanel h3 {font-size:1.16em}
+.tvPanel p {color:#bdcfdb}
+.tvPanel .tvStatus {color:#8ee4db; margin-bottom:.35em}
+.tvPanel section + section { border-top:1px solid #26404f; }
+.tvPanel button {
+  font-size:inherit;
+  min-height:2.7em;
+  padding:.56em 1em;
+  border-radius:4px;
+}
+.tvPanel button:focus-visible {outline:3px solid #ffde9f;outline-offset:3px}
+.tvPanel button[aria-pressed=true] {
+  color: #acfff0;
+  border-color: #81e6cf;
+  background: #184642;
+  box-shadow:inset 0 -3px #81e6cf;
+}
+.tvChoices { display:grid; grid-template-columns:repeat(3,1fr); gap:.65em; margin:1em 0; }
+.tvPanel small { color:#98d5d3; font-size:.86em; letter-spacing:.05em; }
+#tvViewer .tvStudy {height:48vh}
+#tvViewer .tvFullObject {width:100%;height:100%}
+#tvViewer .tvFullObject::before {filter:drop-shadow(0 9px 13px #01091180)}
+html[data-tv-motion] #tvViewer .tvFullObject::before {animation: tvExhibit 7s ease-in-out infinite alternate}
+@keyframes tvExhibit {
+  from {transform: translate(-50%,-49%) scale(.975)}
+  to {transform: translate(-50%,-51%) scale(1.015)}
+}
+
+
+/* A fixed pair of columns keeps all launch actions aligned on both profiles. */
+#inside .cover25 nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: min(100%, 26vw);
+  gap: .65vw;
+}
+#inside .cover25 nav button {
+  min-height: max(45px, 5.6vh);
+  font-size: var(--tv-text);
+  padding: .5em .7em;
+  white-space: nowrap;
+}
+#inside .cover25 .caption25 { font-size: clamp(11px, .8vw, 16px); }
+#tvSettings .tvStatus { font-variant-numeric: tabular-nums; }
+

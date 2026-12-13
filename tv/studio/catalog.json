@@ -1,0 +1,818 @@
+{
+  "engineering": {
+    "module": "industry",
+    "name": "Colony Base"
+  },
+  "starbase": {
+    "module": "industry",
+    "name": "Star Base"
+  },
+  "marine": {
+    "module": "industry",
+    "name": "Marine Barracks"
+  },
+  "reinforced": {
+    "module": "industry",
+    "name": "Reinforced Hull"
+  },
+  "prism": {
+    "module": "industry",
+    "name": "Prism Array"
+  },
+  "beacon": {
+    "module": "industry",
+    "name": "Beacon Array"
+  },
+  "factory": {
+    "module": "industry",
+    "name": "Automated Factory"
+  },
+  "heavy": {
+    "module": "industry",
+    "name": "Heavy Armor"
+  },
+  "horizon": {
+    "module": "industry",
+    "name": "Horizon Array"
+  },
+  "pods": {
+    "module": "industry",
+    "name": "Battle Pods"
+  },
+  "troopPods": {
+    "module": "industry",
+    "name": "Crew Pods"
+  },
+  "survivalPods": {
+    "module": "industry",
+    "name": "Survival Pods"
+  },
+  "port": {
+    "module": "industry",
+    "name": "Space Port"
+  },
+  "barracks": {
+    "module": "industry",
+    "name": "Armor Barracks"
+  },
+  "falcon": {
+    "module": "industry",
+    "name": "Falcon Array"
+  },
+  "mine": {
+    "module": "industry",
+    "name": "Automated Ore Works"
+  },
+  "battlestation": {
+    "module": "industry",
+    "name": "Battlestation"
+  },
+  "oriel": {
+    "module": "industry",
+    "name": "Oriel Array"
+  },
+  "damageControl": {
+    "module": "industry",
+    "name": "Advanced Damage Control"
+  },
+  "swarm": {
+    "module": "industry",
+    "name": "Swarm Array"
+  },
+  "swift": {
+    "module": "industry",
+    "name": "Swift Array"
+  },
+  "titan": {
+    "module": "industry",
+    "name": "Titan Construction"
+  },
+  "alba": {
+    "module": "industry",
+    "name": "Alba Array"
+  },
+  "zenith": {
+    "module": "industry",
+    "name": "Zenith Array"
+  },
+  "recycler": {
+    "module": "industry",
+    "name": "Recyclotron"
+  },
+  "repair": {
+    "module": "industry",
+    "name": "Automated Repair Unit"
+  },
+  "planet": {
+    "module": "industry",
+    "name": "Artificial Planet Construction"
+  },
+  "robotic": {
+    "module": "industry",
+    "name": "Robotic Factory"
+  },
+  "halo": {
+    "module": "industry",
+    "name": "Halo Array"
+  },
+  "foundry": {
+    "module": "industry",
+    "name": "Deep Core Mine"
+  },
+  "waste": {
+    "module": "industry",
+    "name": "Core Waste Dump"
+  },
+  "ecology": {
+    "module": "industry",
+    "name": "Advanced City Planning"
+  },
+  "fortress": {
+    "module": "industry",
+    "name": "Star Fortress"
+  },
+  "harrier": {
+    "module": "industry",
+    "name": "Harrier Array"
+  },
+  "doom": {
+    "module": "industry",
+    "name": "Citadel Hull Engineering"
+  },
+  "eclipse": {
+    "module": "industry",
+    "name": "Eclipse Array"
+  },
+  "drive": {
+    "module": "industry",
+    "name": "Nuclear Drive"
+  },
+  "fission": {
+    "module": "industry",
+    "name": "Freighter Fleet"
+  },
+  "starlight": {
+    "module": "industry",
+    "name": "Starlight Array"
+  },
+  "colony": {
+    "module": "industry",
+    "name": "Colony Ship"
+  },
+  "outpost": {
+    "module": "industry",
+    "name": "Outpost Ship"
+  },
+  "transport": {
+    "module": "industry",
+    "name": "Transport"
+  },
+  "speed": {
+    "module": "industry",
+    "name": "Fusion Drive"
+  },
+  "augmented": {
+    "module": "industry",
+    "name": "Augmented Engines"
+  },
+  "sunburst": {
+    "module": "industry",
+    "name": "Sunburst Array"
+  },
+  "speed2": {
+    "module": "industry",
+    "name": "Ion Drive"
+  },
+  "capacitor": {
+    "module": "industry",
+    "name": "Shield Capacitor"
+  },
+  "corona": {
+    "module": "industry",
+    "name": "Coronal Array"
+  },
+  "speed3": {
+    "module": "industry",
+    "name": "Anti-Matter Drive"
+  },
+  "aurora": {
+    "module": "industry",
+    "name": "Aurora Array"
+  },
+  "flare": {
+    "module": "industry",
+    "name": "Flare Array"
+  },
+  "replicator": {
+    "module": "industry",
+    "name": "Food Replicators"
+  },
+  "transporter": {
+    "module": "industry",
+    "name": "Transporters"
+  },
+  "mega": {
+    "module": "industry",
+    "name": "Compact Conduits"
+  },
+  "focus": {
+    "module": "industry",
+    "name": "High Energy Focus"
+  },
+  "absorber": {
+    "module": "industry",
+    "name": "Energy Absorber"
+  },
+  "speed4": {
+    "module": "industry",
+    "name": "Hyper Drive"
+  },
+  "hyperX": {
+    "module": "industry",
+    "name": "Cascade Capacitors"
+  },
+  "abacus": {
+    "module": "industry",
+    "name": "Abacus Array"
+  },
+  "speed5": {
+    "module": "industry",
+    "name": "Interphased Drive"
+  },
+  "phasewheel": {
+    "module": "industry",
+    "name": "Phasewheel Array"
+  },
+  "nova": {
+    "module": "industry",
+    "name": "Nova Array"
+  },
+  "fuel": {
+    "module": "industry",
+    "name": "Standard Fuel Cells"
+  },
+  "tanks": {
+    "module": "industry",
+    "name": "Extended Fuel Tanks"
+  },
+  "armor1": {
+    "module": "industry",
+    "name": "Titanium Armor"
+  },
+  "lunar": {
+    "module": "industry",
+    "name": "Lunar Array"
+  },
+  "range": {
+    "module": "industry",
+    "name": "Deuterium Fuel Cells"
+  },
+  "armor2": {
+    "module": "industry",
+    "name": "Laminated Composite"
+  },
+  "processor": {
+    "module": "industry",
+    "name": "Pollution Processor"
+  },
+  "cinder": {
+    "module": "industry",
+    "name": "Cinder Array"
+  },
+  "range2": {
+    "module": "industry",
+    "name": "Iridium Fuel Cells"
+  },
+  "renewer": {
+    "module": "industry",
+    "name": "Atmospheric Renewer"
+  },
+  "iris": {
+    "module": "industry",
+    "name": "Iris Array"
+  },
+  "nano": {
+    "module": "industry",
+    "name": "Nano Disassemblers"
+  },
+  "micro": {
+    "module": "industry",
+    "name": "Microlite Construction"
+  },
+  "armor3": {
+    "module": "industry",
+    "name": "Boron Mesh"
+  },
+  "range3": {
+    "module": "industry",
+    "name": "Uridium Fuel Cells"
+  },
+  "armor4": {
+    "module": "industry",
+    "name": "Dense Foil"
+  },
+  "quartz": {
+    "module": "industry",
+    "name": "Quartz Array"
+  },
+  "range4": {
+    "module": "industry",
+    "name": "Thorium Fuel Cells"
+  },
+  "armor5": {
+    "module": "industry",
+    "name": "Carbide Plate"
+  },
+  "academy": {
+    "module": "life",
+    "name": "Space Academy"
+  },
+  "xeno": {
+    "module": "life",
+    "name": "Xeno Psychology"
+  },
+  "alien": {
+    "module": "life",
+    "name": "Alien Management Center"
+  },
+  "exchange": {
+    "module": "life",
+    "name": "Stock Exchange"
+  },
+  "astro": {
+    "module": "life",
+    "name": "Astro University"
+  },
+  "government": {
+    "module": "life",
+    "name": "Advanced Government"
+  },
+  "currency": {
+    "module": "life",
+    "name": "Galactic Currency Exchange"
+  },
+  "computer1": {
+    "module": "life",
+    "name": "Electronic Computer"
+  },
+  "lab": {
+    "module": "life",
+    "name": "Research Lab"
+  },
+  "computer2": {
+    "module": "life",
+    "name": "Optronic Computer"
+  },
+  "guidance": {
+    "module": "life",
+    "name": "Tracking Coordinator"
+  },
+  "neural": {
+    "module": "life",
+    "name": "Neural Scanner"
+  },
+  "scoutlab": {
+    "module": "life",
+    "name": "Scout Lab"
+  },
+  "security": {
+    "module": "life",
+    "name": "Security Stations"
+  },
+  "university": {
+    "module": "life",
+    "name": "Planetary Supercomputer"
+  },
+  "holo": {
+    "module": "life",
+    "name": "Holo Simulator"
+  },
+  "computer3": {
+    "module": "life",
+    "name": "Positronic Computer"
+  },
+  "cybersec": {
+    "module": "life",
+    "name": "Cyber Security Link"
+  },
+  "accuracy": {
+    "module": "life",
+    "name": "Range Finder"
+  },
+  "crystal": {
+    "module": "life",
+    "name": "Crystal Array"
+  },
+  "autolab": {
+    "module": "life",
+    "name": "Autolab"
+  },
+  "computer4": {
+    "module": "life",
+    "name": "Cybertronic Computer"
+  },
+  "analyzer": {
+    "module": "life",
+    "name": "Structural Analyzer"
+  },
+  "androidF": {
+    "module": "life",
+    "name": "Android Farmers"
+  },
+  "androidW": {
+    "module": "life",
+    "name": "Android Workers"
+  },
+  "androidS": {
+    "module": "life",
+    "name": "Android Scientists"
+  },
+  "cybernet": {
+    "module": "life",
+    "name": "Systems Learning Network"
+  },
+  "virtual": {
+    "module": "life",
+    "name": "Virtual Reality Network"
+  },
+  "pleasure": {
+    "module": "life",
+    "name": "Pleasure Dome"
+  },
+  "computer5": {
+    "module": "life",
+    "name": "Moleculartronic Computer"
+  },
+  "lotus": {
+    "module": "life",
+    "name": "Lotus Array"
+  },
+  "farm": {
+    "module": "life",
+    "name": "Hydroponic Farm"
+  },
+  "biosphere": {
+    "module": "life",
+    "name": "Biospheres"
+  },
+  "clone": {
+    "module": "life",
+    "name": "Cloning Center"
+  },
+  "soil": {
+    "module": "life",
+    "name": "Soil Enrichment"
+  },
+  "seeds": {
+    "module": "life",
+    "name": "Seedbank Charter"
+  },
+  "microbiotics": {
+    "module": "life",
+    "name": "Microbiotics"
+  },
+  "telepathy": {
+    "module": "life",
+    "name": "Negotiation Simulations"
+  },
+  "terraform": {
+    "module": "life",
+    "name": "Terraforming"
+  },
+  "subfarm": {
+    "module": "life",
+    "name": "Belowground Farms"
+  },
+  "weather": {
+    "module": "life",
+    "name": "Weather Controller"
+  },
+  "intelligence": {
+    "module": "life",
+    "name": "Heightened Intelligence"
+  },
+  "psionics": {
+    "module": "life",
+    "name": "Psionics"
+  },
+  "antidote": {
+    "module": "life",
+    "name": "Universal Antidote"
+  },
+  "symbiosis": {
+    "module": "life",
+    "name": "Symbiosis Charter"
+  },
+  "fungi": {
+    "module": "life",
+    "name": "Sealed Cultures"
+  },
+  "gaia": {
+    "module": "life",
+    "name": "Biosphere Reconstruction"
+  },
+  "mutation": {
+    "module": "life",
+    "name": "Evolutionary Mutation"
+  },
+  "scanner": {
+    "module": "fields",
+    "name": "Space Scanner"
+  },
+  "array1": {
+    "module": "fields",
+    "name": "Auriga Array"
+  },
+  "polaris": {
+    "module": "fields",
+    "name": "Polaris Array"
+  },
+  "lyra": {
+    "module": "fields",
+    "name": "Perris Array"
+  },
+  "sirius": {
+    "module": "fields",
+    "name": "Sirius Array"
+  },
+  "navigator": {
+    "module": "fields",
+    "name": "Tachyon Scanner"
+  },
+  "comm1": {
+    "module": "fields",
+    "name": "Tachyon Communications"
+  },
+  "orionEye": {
+    "module": "fields",
+    "name": "Nacre Array"
+  },
+  "neutron": {
+    "module": "fields",
+    "name": "Neutron Scanner"
+  },
+  "pulsar": {
+    "module": "fields",
+    "name": "Pulsar Array"
+  },
+  "gravity": {
+    "module": "fields",
+    "name": "Gravity Generator"
+  },
+  "atlas": {
+    "module": "fields",
+    "name": "Atlas Array"
+  },
+  "anchor": {
+    "module": "fields",
+    "name": "Anchor Array"
+  },
+  "gate": {
+    "module": "fields",
+    "name": "Jump Gate"
+  },
+  "comm2": {
+    "module": "fields",
+    "name": "Subspace Communications"
+  },
+  "multiphase": {
+    "module": "fields",
+    "name": "Multi-Phased Shields"
+  },
+  "medusa": {
+    "module": "fields",
+    "name": "Medusa Array"
+  },
+  "stellar": {
+    "module": "fields",
+    "name": "Stellar Array"
+  },
+  "phoenix": {
+    "module": "fields",
+    "name": "Phoenix Array"
+  },
+  "mantle": {
+    "module": "fields",
+    "name": "Mantle Array"
+  },
+  "cobalt": {
+    "module": "fields",
+    "name": "Cobalt Array"
+  },
+  "portal": {
+    "module": "fields",
+    "name": "Containment Link"
+  },
+  "comet": {
+    "module": "fields",
+    "name": "Comet Array"
+  },
+  "comm": {
+    "module": "fields",
+    "name": "Hyperspace Communications"
+  },
+  "sensors": {
+    "module": "fields",
+    "name": "Sensors"
+  },
+  "quasar": {
+    "module": "fields",
+    "name": "Quasar Array"
+  },
+  "stargate": {
+    "module": "fields",
+    "name": "Star Gate"
+  },
+  "temporal": {
+    "module": "fields",
+    "name": "Temporal Array"
+  },
+  "vortex": {
+    "module": "fields",
+    "name": "Vortex Array"
+  },
+  "shield1": {
+    "module": "fields",
+    "name": "Class I Shield"
+  },
+  "ember": {
+    "module": "fields",
+    "name": "Ember Array"
+  },
+  "mirage": {
+    "module": "fields",
+    "name": "Mirage Array"
+  },
+  "stabilizer": {
+    "module": "fields",
+    "name": "Inertial Stabilizer"
+  },
+  "tensor": {
+    "module": "fields",
+    "name": "Tensor Array"
+  },
+  "haloG": {
+    "module": "fields",
+    "name": "Helix Array"
+  },
+  "radiation": {
+    "module": "fields",
+    "name": "Planetary Radiation Shield"
+  },
+  "shield3": {
+    "module": "fields",
+    "name": "Class III Shield"
+  },
+  "warp": {
+    "module": "fields",
+    "name": "Warp Dissipater"
+  },
+  "stealth": {
+    "module": "fields",
+    "name": "Stealth Field"
+  },
+  "gossamer": {
+    "module": "fields",
+    "name": "Gossamer Array"
+  },
+  "shadow": {
+    "module": "fields",
+    "name": "Shadow Array"
+  },
+  "lightning": {
+    "module": "fields",
+    "name": "Lightning Field"
+  },
+  "spectrum": {
+    "module": "fields",
+    "name": "Spectrum Array"
+  },
+  "tempest": {
+    "module": "fields",
+    "name": "Tempest Array"
+  },
+  "shield5": {
+    "module": "fields",
+    "name": "Class V Shield"
+  },
+  "singularity": {
+    "module": "fields",
+    "name": "Singularity Array"
+  },
+  "equinox": {
+    "module": "fields",
+    "name": "Equinox Array"
+  },
+  "cloak": {
+    "module": "fields",
+    "name": "Cloaking Device"
+  },
+  "stasis": {
+    "module": "fields",
+    "name": "Stasis Field"
+  },
+  "hard": {
+    "module": "fields",
+    "name": "Hard Shields"
+  },
+  "shield7": {
+    "module": "fields",
+    "name": "Class VII Shield"
+  },
+  "flux": {
+    "module": "fields",
+    "name": "Planetary Flux Shield"
+  },
+  "arc": {
+    "module": "fields",
+    "name": "Arc Array"
+  },
+  "displacement": {
+    "module": "fields",
+    "name": "Displacement Device"
+  },
+  "teleporter": {
+    "module": "fields",
+    "name": "Subspace Teleporter"
+  },
+  "nullifier": {
+    "module": "fields",
+    "name": "Inertial Nullifier"
+  },
+  "shield10": {
+    "module": "fields",
+    "name": "Class X Shield"
+  },
+  "barrier": {
+    "module": "fields",
+    "name": "Planetary Barrier Shield"
+  },
+  "phase": {
+    "module": "fields",
+    "name": "Phasing Cloak"
+  },
+  "hyper0": {
+    "module": "industry",
+    "name": "Hyper-Advanced Construction"
+  },
+  "hyper1": {
+    "module": "industry",
+    "name": "Hyper-Advanced Power"
+  },
+  "hyper2": {
+    "module": "industry",
+    "name": "Hyper-Advanced Chemistry"
+  },
+  "hyper3": {
+    "module": "life",
+    "name": "Hyper-Advanced Sociology"
+  },
+  "hyper4": {
+    "module": "life",
+    "name": "Hyper-Advanced Computers"
+  },
+  "hyper5": {
+    "module": "life",
+    "name": "Hyper-Advanced Biology"
+  },
+  "hyper6": {
+    "module": "fields",
+    "name": "Hyper-Advanced Physics"
+  },
+  "hyper7": {
+    "module": "fields",
+    "name": "Hyper-Advanced Force Fields"
+  },
+  "ray": {
+    "module": "fields",
+    "name": "Cinder Lance"
+  },
+  "damper": {
+    "module": "fields",
+    "name": "Fold Matrix"
+  },
+  "reflection": {
+    "module": "fields",
+    "name": "Return Screen"
+  },
+  "quantum": {
+    "module": "fields",
+    "name": "Breakaway Core"
+  },
+  "particle": {
+    "module": "fields",
+    "name": "Halo Emitter"
+  },
+  "spatial": {
+    "module": "fields",
+    "name": "Sink Array"
+  },
+  "xentronium": {
+    "module": "fields",
+    "name": "Woven Ceramic"
+  },
+  "blackhole": {
+    "module": "fields",
+    "name": "Inertia Anchor"
+  }
+}

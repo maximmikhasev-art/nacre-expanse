@@ -1,0 +1,6 @@
+/dist/
+/plates/
+*.apk
+*.p12
+*.jks
+

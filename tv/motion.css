@@ -1,0 +1,229 @@
+/* The glass is composited over the observatory plate and behind its menu.
+   Size and position match the existing 1859 × 846 cover image. */
+.tvObservatory {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  container-type: size;
+  pointer-events: none;
+}
+.tvPanorama {
+  position: absolute;
+  top: 50%;
+  left: 64%;
+  transform: translate(-64%, -50%);
+  width: max(100cqw, 219.74cqh);
+  aspect-ratio: 1859 / 846;
+}
+.tvPanorama i { position: absolute; display: block; }
+.tvDawn {
+  left: 60.65%;
+  top: 44.35%;
+  width: 32%;
+  aspect-ratio: 2;
+  transform: translate(-50%, -50%);
+  background:
+    radial-gradient(ellipse 50% 2%, #fff6d4e0 0%, #ffc07979 24%, #b8c6ff32 55%, transparent),
+    radial-gradient(ellipse 41% 15%, #fff9dd7d, #ffc17535 28%, transparent),
+    radial-gradient(circle closest-side, #ffac702e, #ff89461c 43%, transparent);
+}
+.tvThruster {
+  left: 60.3%;
+  top: 31.15%;
+  width: 4.2%;
+  aspect-ratio: 5;
+  transform: rotate(-10deg);
+  transform-origin: 100% 50%;
+  background: radial-gradient(ellipse 94% 48% at 100% 50%, #f3ffff, #7cddff9c 35%, transparent);
+}
+.tvSignal {
+  left: 72.65%;
+  top: 18.6%;
+  width: .24%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #fff5df;
+  box-shadow: 0 0 .34vw .13vw #ff9e4e, 0 0 .9vw .25vw #fa873b80;
+  opacity: .38;
+}
+.tvShuttle {
+  left: 49%;
+  top: 28%;
+  width: 3.5%;
+  aspect-ratio: 4;
+  opacity: 0;
+}
+.tvShuttle::before, .tvShuttle::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.tvShuttle::before {
+  background:
+    radial-gradient(ellipse 13% 9% at 74% 40%, #e1efff, #427a93 64%, transparent),
+    repeating-linear-gradient(90deg, transparent 0 8%, #030b1740 9% 10%),
+    linear-gradient(#bd996f 8%, #303a44 22%, #b2b5a8 35%, #6f7b81 40%, #141d26 57%, #1d2934 64%, #d59e61 80%);
+  clip-path: polygon(0 26%, 20% 29%, 11% 0, 29% 4%, 42% 24%, 67% 28%, 75% 18%,
+      83% 27%, 88% 43%, 100% 55%, 86% 65%, 60% 67%, 27% 98%, 7% 92%, 18% 65%, 0 71%);
+}
+.tvShuttle::after {
+  transform: translateX(-98%);
+  background: radial-gradient(ellipse 100% 30% at 100% 48%, #fff 0%, #91d7ffbb 16%, transparent 100%);
+}
+[data-tv-motion] #window10[open] .tvDawn { animation: tvSunrise 8s ease-in-out infinite alternate; }
+[data-tv-motion] #window10[open] .tvThruster { animation: tvIonDrive 2.6s ease-in-out infinite alternate; }
+[data-tv-motion] #window10[open] .tvSignal { animation: tvSignal 5s ease-in-out infinite; }
+[data-tv-motion] #window10[open] .tvShuttle { animation: tvApproach 23s linear -3s infinite; }
+@keyframes tvSunrise {
+  from { opacity: .48; transform: translate(-50%, -50%) scale(.76); }
+  to { opacity: 1; transform: translate(-50%, -50%) scale(1.18); }
+}
+@keyframes tvIonDrive {
+  from { opacity: .28; transform: rotate(-10deg) scaleX(.67); }
+  to { opacity: .88; transform: rotate(-10deg) scaleX(1.08); }
+}
+@keyframes tvSignal {
+  0%, 45%, 100% { opacity: .12; }
+  24% { opacity: .95; }
+}
+@keyframes tvApproach {
+  0% { opacity: 0; transform: translate(0, 0) rotate(-25deg) scale(1.4); }
+  8% { opacity: .98; }
+  28% { transform: translate(300%, -490%) rotate(-15deg) scale(.78); }
+  51% { opacity: .8; transform: translate(485%, -610%) rotate(-1deg) scale(.46); }
+  69%, 100% { opacity: 0; transform: translate(590%, -555%) rotate(14deg) scale(.23); }
+}
+
+/* Let foreground light and gas drift around fixed, clickable star positions.
+   The modal observer suspends chart effects while another screen is open. */
+#sky .star10 i { pointer-events: none; }
+#sky .sun10:is(.selected, :hover) .star10 i:first-child::before {
+  content: "";
+  position: absolute;
+  inset: -34%;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, var(--light), transparent 93%);
+  opacity: .33;
+}
+#sky .sun10.selected .star10 i:first-child::after {
+  content: "";
+  position: absolute;
+  inset: 46% -90%;
+  background: radial-gradient(ellipse closest-side, #fff8eccc, var(--light) 18%, transparent);
+  opacity: .56;
+}
+[data-tv-chart] #sky .sun10.selected .star10 i::before {
+  animation: tvCorona 5.2s ease-in-out infinite alternate;
+}
+[data-tv-chart] #sky .sun10.selected .star10 i::after {
+  animation: tvRays 7s ease-in-out infinite alternate;
+}
+[data-tv-chart] #sky .terrain16 .cloud16 i {
+  animation: tvVapour 26s ease-in-out infinite alternate;
+}
+[data-tv-chart] #sky .terrain16 .cloud16:nth-child(odd) i {
+  animation-direction: alternate-reverse;
+  animation-duration: 33s;
+}
+[data-tv-chart] #sky .terrain16 .void16 i { animation: tvWell 48s linear infinite; }
+#sky .whorl { pointer-events: none; }
+[data-tv-chart] #sky .whorl { animation: tvWell 12s linear infinite reverse; }
+#sky .route10 span::before {
+  content: "";
+  position: absolute;
+  inset: 35% 77% 44% -70%;
+  transform-origin: right;
+  background: radial-gradient(ellipse at right, #d1ffff 3%, #64c6f2a3 28%, transparent 70%);
+  pointer-events: none;
+}
+[data-tv-chart] #sky .route10.tvFlying span::before {
+  animation: tvRays 1.3s ease-in-out infinite alternate;
+}
+@keyframes tvCorona {
+  from { opacity: .16; transform: scale(.88); }
+  to { opacity: .38; transform: scale(1.35); }
+}
+@keyframes tvRays {
+  from { opacity: .35; transform: scaleX(.72); }
+  to { opacity: .74; transform: scaleX(1.15); }
+}
+@keyframes tvVapour {
+  from { transform: rotate(var(--angle)) scale(.97); opacity: .76; }
+  to { transform: rotate(calc(var(--angle) + 16deg)) scale(1.14); opacity: .96; }
+}
+@keyframes tvWell {
+  from { transform: rotate(0); }
+  to { transform: rotate(360deg); }
+}
+#sky .star10 i.tvArrival, #sky .star10 .tvIngress {
+  position: absolute;
+  pointer-events: none;
+  opacity: 0;
+}
+#sky .star10 i.tvArrival {
+  border: 1.4px solid #a9f7ff;
+  background: radial-gradient(closest-side, transparent 66%, #80ddff56 96%, transparent);
+  box-shadow: 0 0 12px #7ac2ff;
+}
+#sky .star10 .tvIngress {
+  left: 50%;
+  top: 50%;
+  width: 54px;
+  height: 5px;
+  transform-origin: left;
+  background: radial-gradient(ellipse 99% 50% at 0 50%, white, #9ff6ff 12%, transparent);
+}
+[data-tv-chart] #sky .star10 i.tvArrival { animation: tvArrival 1.3s .39s ease-out; }
+[data-tv-chart] #sky .star10 .tvIngress { animation: tvIngress .53s ease-in; }
+@keyframes tvArrival {
+  0% { opacity: 0; transform: scale(.4); }
+  18% { opacity: .88; }
+  100% { opacity: 0; transform: scale(2); }
+}
+@keyframes tvIngress {
+  0% { opacity: 0; transform: translate(var(--dx), var(--dy)) rotate(var(--bearing)) scaleX(.2); }
+  55%, 88% { opacity: 1; }
+  100% { opacity: 0; transform: translate(0, 0) rotate(var(--bearing)) scaleX(1); }
+}
+
+/* Light on the distant ridge and the foreground planet arrive separately.
+   The movement is confined to story art, leaving controls in their places. */
+[data-tv-motion] #window10[open] :is(.departure25, .planetLead21) .colonyScene25 {
+  animation: tvLandscape 9s ease-out;
+}
+[data-tv-motion] .planetLead21 .orbit25 { animation: tvWorld .86s cubic-bezier(.17,.79,.23,1); }
+[data-tv-motion] .hail25 .polFirst25 .race-portrait::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(transparent 30%, #7ef3ff22 46%, #c7f9ff9e 50%, transparent 51%);
+  animation: tvHail .92s ease-in-out both;
+}
+@keyframes tvLandscape {
+  from { transform: translateX(-2.4%) scale(1.1); }
+  to { transform: translateX(0) scale(1); }
+}
+@keyframes tvWorld {
+  from { opacity: .65; transform: translateX(-18%) scale(.84); }
+  to { opacity: 1; transform: translateX(0) scale(1); }
+}
+@keyframes tvHail {
+  from { transform: translateY(-90%); opacity: 1; }
+  to { transform: translateY(90%); opacity: 0; }
+}
+
+/* Thin atmospheric limb, low enough to leave grid lines and counters clear. */
+.spaceBoard23 {
+  background-image:
+    radial-gradient(ellipse 114% 82% at 93% 171%, #040c16 85%, #1f4460 95%, #53839d 98%, #a1d9ec 98.6%, #6dbde05c 99.2%, #4aa9d717 104%, transparent 116%),
+    radial-gradient(ellipse at 19% 85%, #243b54aa, transparent 57%),
+    linear-gradient(151deg, #0509116e, #030811cb),
+    var(--nebula);
+}
+[data-tv-motion] .spaceBoard23 .chosen12 .shieldRing16 { animation: tvShield 2.4s ease-in-out infinite alternate; }
+@keyframes tvShield {
+  from { opacity: .65; }
+  to { opacity: 1; }
+}
