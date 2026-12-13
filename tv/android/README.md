@@ -33,6 +33,24 @@ adb install -r /tmp/Nacre-Expanse-TV.apk
 adb shell am start -n io.github.maximmikhasev.nacreexpanse.tv/.GameActivity
 ```
 
+## Test the bundled game offline
+
+With Playwright and Chromium installed, run the following from the repository root.
+The first command tests the development build. The second pair checks the game
+files extracted from the APK. Set `CHROME_PATH` to use an existing Chromium binary.
+
+```sh
+node tv/qa.cjs
+unzip -q /tmp/Nacre-Expanse-TV.apk 'assets/*' -d /tmp/nacre-apk-test
+node tv/qa.cjs /tmp/nacre-apk-test/assets
+```
+
+The test blocks external requests, uses the Android content security policy, checks
+texture uniqueness and decoding, switches display and motion modes, selects
+research with a mouse, enlarges its model, advances a turn, and restores a save
+after reload at both resolutions. Test installation, the Android file picker,
+cloud transfers and frame pacing separately on the target TV.
+
 ## Display and input
 
 The app requests a supported 3840 × 2160 mode when the current frame rate can be preserved. Android controls the final rendering surface. The page receives `tv=1&mode=auto&width=W&height=H&density=D`, with measured dimensions in pixels. TV quality preferences and campaign data share the same local storage across display profiles.
